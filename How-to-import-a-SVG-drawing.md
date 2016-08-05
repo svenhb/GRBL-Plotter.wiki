@@ -10,12 +10,16 @@ Inside the Setup Dialog 'SVG Import'
 Check 'Get pen index from Color palette' to handle stroke-color of SVG object.  
 Apply a valid GIMP Palette file (which is readable by Inkscape) to assign SVG Colors to tool numbers. Palette Color 1 results to tool number 0.
 Example:  
-<GIMP Palette
-Name: STABILO 88
-Columns: 3
-# 
-108 194 227  eisgrün (13)
- 35  24  72  nachtblau (22)>
+`GIMP Palette`
+`Name: STABILO 88`
+`Columns: 3`
+`# `
+`108 194 227  eisgrün (13)   - tool 0`
+ `35  24  72  nachtblau (22) - tool 1`
+`.`
+`.`
+`.`
+
 
 Import SVG by drag and drop file on GUI (except text editor area)
 Color difference will be calculated via Distance in RGB-Space:  
