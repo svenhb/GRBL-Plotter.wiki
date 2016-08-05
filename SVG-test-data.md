@@ -17,4 +17,4 @@ Following SVG elements were implemented after evaluating a lot of different SVG 
 High amount of path data (generates 48500 GCode lines):  
 Site: [https://openclipart.org/detail/231300/silhouette-flourish-design-14](https://openclipart.org/detail/231300/silhouette-flourish-design-14)  
 Data: [Silhouette-Flourish-Design-14.svg](https://openclipart.org/download/231300/Silhouette-Flourish-Design-14.svg)  
-Such kind of files were the reason to switch from string-variable to StringBuilder-object inside the SVGToGCode class.
+Such kind of files were the reason to switch from string-variable to StringBuilder-object inside the SVGToGCode class, which drops the conversion time from minutes to seconds.
