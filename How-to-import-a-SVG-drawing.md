@@ -21,10 +21,9 @@ Otherwise the Default Colors 'black', 'red', 'green' and 'blue' will be used.
 * Check 'Sort objects by pen index' to sort GCode by ascending tool number (otherwise tool order is same as Color occurance in SVG file).   
 * Check 'Add Tool Change command' to insert `M6 Tx` command to the GCode.  
 
-Import SVG by drag and drop file on GUI (except text editor area)
+Import SVG file by drag and drop file on GUI (except text editor area) or via file Dialog.  
+
 Color difference will be calculated via Distance in RGB-Space:  
 Math.Sqrt((c1.R - c2.R) * (c1.R - c2.R) + (c1.G - c2.G) * (c1.G - c2.G) + (c1.B - c2.B)*(c1.B - c2.B)); }
 
-palette-color (= tool nr) with lowest difference will be taken to draw a SVG path  
-
-Tools are sorted by tool nr in ascending order (Tool with lowest number first)  
+Palette-color (= tool nr) with lowest difference will be taken to select a tool nr. for a SVG path.  
