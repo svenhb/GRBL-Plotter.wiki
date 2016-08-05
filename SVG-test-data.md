@@ -17,15 +17,15 @@ Just drag and drop links to GRBL-Plotter GUI to check Import function (doesn't w
 
 ###Difficult data
 High amount of path data:  
-Site: https://openclipart.org/detail/231300/silhouette-flourish-design-14
+Site: https://openclipart.org/detail/231300/silhouette-flourish-design-14  
 [Silhouette-Flourish-Design-14.svg](https://openclipart.org/download/231300/Silhouette-Flourish-Design-14.svg)  
 
-Site: https://openclipart.org/detail/220426/hearts-in-heart-enhanced
+Site: https://openclipart.org/detail/220426/hearts-in-heart-enhanced  
 [Hearts-In-Heart-Enhanced.svg](Data: https://openclipart.org/download/220426/Hearts-In-Heart-Enhanced.svg)
 
-Site: https://openclipart.org/detail/231633/colorful-circle-fractal
+Site: https://openclipart.org/detail/231633/colorful-circle-fractal  
 [Colorful-Circle-Fractal.svg](Data: https://openclipart.org/download/231633/Colorful-Circle-Fractal.svg)
 
 ###Not working file
 It's stored with wrong Encoding (just download and save as UTF-8 to get it working)  
-[https://openclipart.org/detail/27667/stamp-frame-by-kuhlo-27667](https://openclipart.org/detail/27667/stamp-frame-by-kuhlo-27667)
+[https://openclipart.org/detail/27667/stamp-frame-by-kuhlo-27667](https://openclipart.org/download/27667/kuhlo-Stamp-frame-4.svg)
