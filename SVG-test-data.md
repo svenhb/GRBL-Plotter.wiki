@@ -1,6 +1,8 @@
 #Test data for SVG Import
 Just drag and drop links to GRBL-Plotter GUI to check Import function (doesn't work with IE but with Chrome).
 
+Following SVG elements were implemented after evaluating a lot of different SVG files, e.g. from openclipart.org, and generating SVG code with Inkscape.  
+
 ###Basic shapes (check [W3C SVG shapes description](http://www.w3.org/TR/SVG/shapes.html))
 [Test the ‘circle’ element](http://www.w3.org/TR/SVG/images/shapes/circle01.svg)  
 [Test the ‘line’ element](http://www.w3.org/TR/SVG/images/shapes/line01.svg)  
