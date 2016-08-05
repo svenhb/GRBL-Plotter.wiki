@@ -6,7 +6,7 @@ Open Inkscape and load the new Palette (Little black triangle on right side of P
 Load a SVG drawing and change color of objects to a Color, given in the Palette, or make a new drawing.  
 
 ###Preset in GRBL-Plotter:
-Inside the Setup Dialog 'SVG Import'  
+Inside the Setup Dialog 'SVG Import':  
 Check 'Get pen index from Color palette' to handle stroke-color of SVG object.  
 Apply a valid GIMP Palette file (which is readable by Inkscape) to assign SVG Colors to tool numbers. Palette Color 1 results to tool number 0.
 Example:  
@@ -19,7 +19,9 @@ Example:
 `.`  
 `.`    
 `.`  
-
+Otherwise the Default Colors 'black', 'red', 'green' and 'blue' will be used.  
+Check 'Sort objects by pen index' to sort GCode by ascending tool number (otherwise tool order is same as Color occurance in SVG file).   
+Check 'Add Tool Change command' to insert `M6 Tx` command to the GCode.  
 
 Import SVG by drag and drop file on GUI (except text editor area)
 Color difference will be calculated via Distance in RGB-Space:  
