@@ -1,13 +1,13 @@
 #Test data for SVG Import
-Just drag and drop link to GUI to check Import function
+Just drag and drop links to GRBL-Plotter GUI to check Import function
 
 ###Basic shapes (check [SVG description](http://www.w3.org/TR/SVG/shapes.html))
-[Test the ‘rect’ element](http://www.w3.org/TR/SVG/images/shapes/rect02.svg)
-[Test the ‘circle’ element](http://www.w3.org/TR/SVG/images/shapes/circle01.svg)
-[Test The ‘ellipse’ element](http://www.w3.org/TR/SVG/images/shapes/ellipse01.svg)
-[Test the ‘line’ element](http://www.w3.org/TR/SVG/images/shapes/line01.svg)
-[Test the ‘polyline’ element](http://www.w3.org/TR/SVG/images/shapes/polyline01.svg)
-[Test the ‘polygon’ element](http://www.w3.org/TR/SVG/images/shapes/polygon01.svg)
+[Test the ‘rect’ element](http://www.w3.org/TR/SVG/images/shapes/rect02.svg)  
+[Test the ‘circle’ element](http://www.w3.org/TR/SVG/images/shapes/circle01.svg)  
+[Test The ‘ellipse’ element](http://www.w3.org/TR/SVG/images/shapes/ellipse01.svg)  
+[Test the ‘line’ element](http://www.w3.org/TR/SVG/images/shapes/line01.svg)  
+[Test the ‘polyline’ element](http://www.w3.org/TR/SVG/images/shapes/polyline01.svg)  
+[Test the ‘polygon’ element](http://www.w3.org/TR/SVG/images/shapes/polygon01.svg)  
 
 Path elements
 Test cubic Bézier commands:
