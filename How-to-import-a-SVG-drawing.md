@@ -17,7 +17,7 @@ Example:
 `108 194 227  eisgrün (13)   - tool 0`  
 `35  24  72  nachtblau (22) - tool 1`  
 etc...   
-Otherwise the default colors 'black', 'red', 'green' and 'blue' will be used ans assigned to tool number 0,1,2,3.  
+Otherwise the default colors 'black', 'red', 'green' and 'blue' will be used and assigned to tool number 0,1,2,3.  
 * Check 'Sort objects by pen index' to sort GCode by ascending tool number (otherwise tool order is same as color occurance in SVG file).   
 * Check 'Add Tool Change command' to insert `M6 Tx` command to the GCode.  
 
