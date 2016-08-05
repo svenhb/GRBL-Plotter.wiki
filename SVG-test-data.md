@@ -16,16 +16,6 @@ Just drag and drop links to GRBL-Plotter GUI to check Import function (doesn't w
 [Test Transformation](http://www.w3.org/TR/SVG/images/coords/Nested.svg)  
 
 ###Difficult data
-High amount of path data:  
+High amount of path data (generates 48500 GCode lines):  
 Site: [https://openclipart.org/detail/231300/silhouette-flourish-design-14](https://openclipart.org/detail/231300/silhouette-flourish-design-14)  
 Data: [Silhouette-Flourish-Design-14.svg](https://openclipart.org/download/231300/Silhouette-Flourish-Design-14.svg)  
-
-Site: [https://openclipart.org/detail/220426/hearts-in-heart-enhanced](https://openclipart.org/detail/220426/hearts-in-heart-enhanced)  
-Data: [Hearts-In-Heart-Enhanced.svg](https://openclipart.org/download/220426/Hearts-In-Heart-Enhanced.svg)  
-
-Site: [https://openclipart.org/detail/231633/colorful-circle-fractal](https://openclipart.org/detail/231633/colorful-circle-fractal)  
-Data: [Colorful-Circle-Fractal.svg](https://openclipart.org/download/231633/Colorful-Circle-Fractal.svg)  
-
-###Not working file
-It's stored with wrong Encoding (just download and save as UTF-8 to get it working)  
-[https://openclipart.org/detail/27667/stamp-frame-by-kuhlo-27667](https://openclipart.org/download/27667/kuhlo-Stamp-frame-4.svg)  
