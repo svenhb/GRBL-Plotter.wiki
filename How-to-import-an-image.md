@@ -5,7 +5,8 @@ Check Video below...
 * Open desired picture in IrfanView
 * Decrease color depth to 256 colors
 * Import my individual palette "Stabilo_by_PN.pal" (Stabilo Fineliner colors) (/GRBL-Plotter/bin/Release/_misc/)
-* Adapt wrong colors via "Show Paint dialog"
+* Decrease color depth again to a minimum (number of clearly differnent colors)
+* If needen: adapt wrong colors via "Show Paint dialog"
 * Save picture as png or gif without! transparency or save as bmp
 
 ###Setup in GRBL-Plotter
