@@ -14,7 +14,7 @@ Following variables are available:
 `gcodeVariable.Add("PRDZ", 0.0);`  
 
 Each variable will be replaced by it's stored value if found in the GCode.  
-E.g. write `G43.1 Z@PRBZ` to set the Z value to the last Z-position thrown with the probing message.  
+E.g. write `Z@PRBZ` to set the Z value to the last Z-position thrown with the probing message.  
 
 My GCode for tool length compensation:  
 `(Move to stationary length sensor at machine coordinates (HOMING NEEDED!))`  
@@ -24,7 +24,7 @@ My GCode for tool length compensation:
 `G53 X-146.6 Y-74 (move in machine coordinates to stationary switch/tool length sensor)`  
 `G91 G1 F500 	  (relative distance mode, feed mode)`  
 `G38.3 Z-50	  (probe toward tool length sensor, stop on contact)`  
-`G43.1 Z@PRBZ	  (Offset Tool)`  
+`**G43.1 Z@PRBZ**	  (Offset Tool)`  
 `G53 G0 Z-8	  (move in machine coordinates to save height)`  
 `G53 Y-85`  
 `G90 G1 F2000`  
