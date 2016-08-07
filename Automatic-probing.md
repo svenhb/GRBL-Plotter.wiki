@@ -1,10 +1,10 @@
 ###GRBL supports probing (check [linuxcnc.org](http://linuxcnc.org/docs/html/gcode/g-code.html#gcode:g38) for further information).  
 
 ###Problem
-If the probing-switch is triggered, GRBL throws a position message and stops movement, but the final stop position is not the position where the switch was triggered because of movement during deceleration of the CNC.  
+If the probing-switch is triggered, GRBL throws a position message and stops movement (check [GRBL feedback messages](https://github.com/grbl/grbl/wiki//Interfacing-with-Grbl#feedback-messages)), but the final stop position is not the position where the switch was triggered because of movement during deceleration of the CNC.  
 
 ###Solution
-A solution is to store the position thrown with the position message internally in the controlling software.
+My solution is to store the position thrown with the position message internally in the controlling software.
 Following variables are available:  
 `gcodeVariable.Add("PRBX", 0.0); // Probing coordinates`  
 `gcodeVariable.Add("PRBY", 0.0);`  
