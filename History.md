@@ -1,4 +1,13 @@
 ##History of the versions
+###Version 1011 (01.01.2017)
+* BugFix: check form-location for valid value
+
+###Version 1010 (31.12.2016)
+* Add GRBL 1.1 support incl. Override and Jogging
+* Export / import machine specific settings (Joystick, Buttons)
+* Control-form for 2nd GRBL hardware
+* Tidy-up main menu
+
 ###Version 0205 (26.09.2016)
 * Add override function, to change feed rate or spindle speed during gcode streaming
 
