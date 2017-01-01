@@ -4,6 +4,7 @@
 
 ###Version 1010 (31.12.2016)
 * Add GRBL 1.1 support incl. Override and Jogging
+* Using same form for 1st and 2nd GRBL-Control
 * Export / import machine specific settings (Joystick, Buttons)
 * Control-form for 2nd GRBL hardware
 * Tidy-up main menu
