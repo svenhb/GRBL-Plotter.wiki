@@ -1,4 +1,10 @@
 ##History of the versions
+
+###Version 1020 (03.01.2017)
+* Simple shapes  
+* Loading GCode with optional replacement of M3 / M4 commands (helpful for 'Laser Mode' $32=1)  
+* renaming files
+
 ###Version 1011 (01.01.2017)
 * BugFix: check form-location for valid value
 
