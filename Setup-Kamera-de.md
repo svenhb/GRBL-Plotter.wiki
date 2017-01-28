@@ -7,7 +7,8 @@ und eine kleine Markierung an den Koordinaten 0;0 (Position nullen) für die Off
 zu erstellen
 
 ### Einrichtung der Kamera  
-####1. Auswahl der Videoquelle ![GRBL-Plotter Scaling](doc/cam_setup_video_de?raw=true "Auswahl der Videoquelle")
+####1. Auswahl der Videoquelle 
+![Auswahl der Videoquelle](doc/cam_setup_video_de?raw=true "Auswahl der Videoquelle")
 ####2. Einstellung der Kamerarotation
  Den Rotationswinkel solange verändern bis das Kamerabild waagerecht und richtig herum ausgerichtet ist. 
 
