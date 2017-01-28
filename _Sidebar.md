@@ -4,4 +4,4 @@
 
 ###English
 * [Kamera Setup](https://github.com/svenhb/GRBL-Plotter/wiki/Setup-camera-en)  
-* [Image Import](https://github.com/svenhb/GRBL-Plotter/wiki/How-to-import-an-image)
+* [Image Import](https://github.com/svenhb/GRBL-Plotter/wiki/How-to-import-an-image-en)
