@@ -8,7 +8,7 @@ zu erstellen
 
 ### Einrichtung der Kamera  
 ####1. Auswahl der Videoquelle 
-![Auswahl der Videoquelle](doc/cam_setup_video_de.png?raw=true "Auswahl der Videoquelle")
+![Auswahl der Videoquelle](../doc/cam_setup_video_de.png?raw=true "Auswahl der Videoquelle")
 ####2. Einstellung der Kamerarotation
  Den Rotationswinkel solange verändern bis das Kamerabild waagerecht und richtig herum ausgerichtet ist. 
 
