@@ -35,3 +35,9 @@ diesem Beispiel sind es zwei Kreise mit r=5mm und r=15mm.
 Nun wird die Skalierung abhängig von der Maschinen-Z-Position (nicht 'Welt' Z-Position) berechnet.
 
 Ist die Kamera nicht mit der Z-Achse verbunden, so darf die Höhe nicht verfahren werden, für "Skalierungsradius unten" und "Skalierungsradius oben" müssen die gleichen Werte angeben werden und im Bild muss die gleiche Position angeklickt werden für "Setze Skalierung obere und untere Position".
+
+####4. Einstellung des Kameraoffsets
+Setze mit dem Werkzeug eine Markierung und nulle das Koordinatensystem  
+Fahre die Markierung in das Fadenkreuz der Kamera und klicke auf 'Bild Offset - Kameraoffset setzen' 
+Nun kann mit den Knöpfen 'Tool -> Cam' und 'Cam -> Tool' zwischen Werkzeug und Kameraposition hin und her gefahren werden.
+
