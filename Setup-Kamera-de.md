@@ -1,0 +1,26 @@
+Die Kamera wird möglichst nahe neben dem Werkzeug montiert.
+Entweder direkt an der Z-Achse oder von der Z-Achse entkoppelt.
+
+Für die weiteren Schritte ist es hilfreich 
+eine waagerechte Markierung für die Kamerarotation 
+und eine kleine Markierung an den Koordinaten 0;0 (Position nullen) für die Offsetbestimmung
+zu erstellen
+
+### Einrichtung der Kamera  
+##1. Auswahl der Videoquelle 
+##2. Einstellung der Kamerarotation
+ Den Rotationswinkel solange verändern bis das Kamerabild waagerecht und richtig herum ausgerichtet ist. 
+
+Ist die Kamera an der Z-Achse befestigt muss sie so augerichtet werden, dass die Bildmitte nicht durch Änderung der Z-Position wandert.
+Dies macht man am besten so:  
+a) fahre die Z-Achse zum tiefsten Punkt und fahre die Markierung ins Fadenkreuz  
+b) fahre die Z-Achse zu höchsten Punkt und kippe die Kamera bis die Markierung im Fadenkreuz ist  
+Wiederhole die Schritte a) und b) bis die gewünschte Genaugkeit erreicht ist.
+
+Ausserdem muss ein Homing durchgeführt werden, da die Skalierung abhängig von den Maschinenkoordinaten gespeichert wird.
+Das Werkstück muss nun mit Markierungen bekannter Größe versehen werden um die Grafik darauf zu skalieren.  
+3. Einstellung der Z-Abhängigen Vergrößerung  
+3.1 Kamera zum tiefsten Punkt fahren und angegeben "Skalierungsradius unten" im Bild markieren 
+3.2 Kamera zum höchsten Punkt fahren und angegeben "Skalierungsradius oben" im Bild markieren 
+
+Ist die Kamera nicht mit der Z-Achse verbunden, so darf die Höhe nicht verfahren werden, für "Skalierungsradius unten" und "Skalierungsradius oben" müssen die gleichen Werte angeben werden und im Bild muss die gleiche Position angeklickt werden für "Setze Skalierung obere und untere Position".
