@@ -1,5 +1,9 @@
 ##History of the versions
 
+###New in version 1030 (28.01.2017) 
+* Two languages - german, english  
+* Rework of the camera form  
+
 ###Version 1020 (03.01.2017)
 * Simple shapes  
 * Loading GCode with optional replacement of M3 / M4 commands (helpful for 'Laser Mode' $32=1)  
