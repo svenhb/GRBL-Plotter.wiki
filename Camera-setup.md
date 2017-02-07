@@ -25,17 +25,17 @@ Repeat steps a) and b) until desired accuracy is reached.
 Furthermore a 'Homing' must be performed, because the scaling will be saved depending on the machine coordinates.
 The work piece must be marked with markers of known size to be able to scale the grafics on it. In my example I used circles with r=5mm and r=15mm. 
 ####3. Adjustment of the Z depending scaling  
-3.1 Kamera zum tiefsten Punkt fahren und "Setze Skalierung untere Position" anklicken, nun die in "Skalierungsradius unten" angegebene Entfernung (also den Kreis mit r=5) im Bild markieren 
-![Skalierung unten](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_bot_de.png)
+3.1 Move camera to owest point and click "Set scaling lower position", now click inside the picture to mark the distance from center given in the field "lower scaling radius" (in example circle with r=5) 
+![scale bottom](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_bot_de.png)
 
-3.2 Kamera zum höchsten Punkt fahren und "Setze Skalierung obere Position" anklicken, nun die in "Skalierungsradius oben" angegebene Entfernung (also den Kreis mit r=15) im Bild markieren 
-![Skalierung oben](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_top_de.png)  
-Nun wird die Skalierung abhängig von der Maschinen-Z-Position (nicht 'Welt' Z-Position) berechnet.
+3.2 Move camera to highest point and click "Set scaling upper position", now click inside the picture to mark the distance from center given in the field "upper scaling radius" (in example circle r=15) 
+![scale top](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_top_de.png)  
+Now the scaling will be calculated depending on the machine Z position (not world position).
 
-Ist die Kamera nicht mit der Z-Achse verbunden, so darf die Höhe nicht verfahren werden, für "Skalierungsradius unten" und "Skalierungsradius oben" müssen die gleichen Werte angeben werden und im Bild muss die gleiche Position angeklickt werden für "Setze Skalierung obere und untere Position".
+If the camera is not mounted on the Z axis, don't change height when teaching lower and upper scaling radius (both radii must be same) on same picture position.
 
-####4. Einstellung des Kameraoffsets
-Setze mit dem Werkzeug eine Markierung und nulle das Koordinatensystem  
-Fahre die Markierung in das Fadenkreuz der Kamera und klicke auf 'Bild Offset - Kameraoffset setzen' 
-Nun kann mit den Knöpfen 'Tool -> Cam' und 'Cam -> Tool' zwischen Werkzeug und Kameraposition hin und her gefahren werden.
+####4. Adjustment of the camera offset
+Set a marker with the tool and zero the coordinate system  
+Move marker below corss hairs and click on "set camera offset" 
+Now the XY postion can be switched between camera and tool position using the buttons 'Tool -> Cam' and 'Cam -> Tool'.
 
