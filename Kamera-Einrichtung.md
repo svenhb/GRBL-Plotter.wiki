@@ -1,4 +1,4 @@
-Die Kamera wird möglichst nahe neben dem Werkzeug montiert.
+Die Kamera wird möglichst nahe neben dem Werkzeug, justierbar, montiert.
 Entweder direkt an der Z-Achse, wie bei meinem Plotter  
 ![Justierbare Kamera](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_fix_de.png)  
 oder von der Z-Achse entkoppelt.
