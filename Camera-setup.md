@@ -1,27 +1,27 @@
-Die Kamera wird möglichst nahe neben dem Werkzeug, justierbar, montiert.
+The camera needs to be mounted close to the tool - adjustable. 
+Either connected to the Z axis, 
 Entweder direkt an der Z-Achse, wie bei meinem Plotter  
 ![Justierbare Kamera](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_fix_de.png)  
-oder von der Z-Achse entkoppelt.
+or independent from the Z axis. 
 
-Für die weiteren Schritte ist es hilfreich eine waagerechte Markierung für die Kamera-Rotation
-und eine kleine Markierung an den Koordinaten 0;0 (Position nullen) für die Offsetbestimmung mit der Maschine
-zu erstellen
 
-### Einrichtung der Kamera  
-####1. Auswahl der Videoquelle 
+For the next steps it is recommended to machine a horizontal marker for camera rotation and a small marker at position 0;0 to calculate the offset - using the tool.
+
+
+### Setup of the camera  
+####1. Selecting the video source 
 ![Auswahl der Videoquelle](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_video_de.png)
 
-####2. Einstellung der Kamera-Rotation
-Den Rotationswinkel solange verändern bis das Kamerabild waagerecht und richtig herum ausgerichtet ist. Die waagerechte
-Linie soll parallel zum Fadenkreuz ausgerichtet sein.  
+####2. Setup of the camera rotation
+Just change the rotation angle until the picture is exactly horizontally aligned. The horizontal marker-line should be parallel to the cross hairs.  
 ![Ausrichtung](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate_de.png) 
 ![Ausrichtung](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate2_de.png)  
 
-Ist die Kamera an der Z-Achse befestigt muss sie so ausgerichtet werden, dass die Bildmitte nicht durch Änderung der Z-Position wandert.
-Dies macht man am besten so:  
-a) fahre die Z-Achse zum tiefsten Punkt und fahre die Markierung ins Fadenkreuz  
-b) fahre die Z-Achse zu höchsten Punkt und kippe die Kamera bis die Markierung im Fadenkreuz ist  
-Wiederhole die Schritte a) und b) bis die gewünschte Genauigkeit erreicht ist.
+If the camera is mounted to the Z axis, it must be aligned in that way, that the center of the picture doesn't move if the Z position is changed. 
+This can be done is this way: 
+a) move Z axis to lowest point, move marker to center of cross hairs (XY position)  
+b) move Z axis to highest point, tilt camera on it's fixture until marker is in center of cross hairs  
+Repeat steps a) and b) until desired accuracy is reached.  
 
 Außerdem muss ein Homing durchgeführt werden, da die Skalierung abhängig von den Maschinenkoordinaten gespeichert wird.
 Das Werkstück muss nun mit Markierungen bekannter Größe versehen werden um die Grafik darauf zu skalieren. In
