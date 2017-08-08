@@ -8,10 +8,10 @@ und eine kleine Markierung an den Koordinaten 0;0 (Position nullen) für die Off
 zu erstellen
 
 ### Einrichtung der Kamera  
-####1. Auswahl der Videoquelle 
+#### 1. Auswahl der Videoquelle 
 ![Auswahl der Videoquelle](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_video_de.png)
 
-####2. Einstellung der Kamera-Rotation
+#### 2. Einstellung der Kamera-Rotation
 Den Rotationswinkel solange verändern bis das Kamerabild waagerecht und richtig herum ausgerichtet ist. Die waagerechte
 Linie soll parallel zum Fadenkreuz ausgerichtet sein.  
 ![Ausrichtung](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate_de.png) 
@@ -36,7 +36,7 @@ Nun wird die Skalierung abhängig von der Maschinen-Z-Position (nicht 'Welt' Z-P
 
 Ist die Kamera nicht mit der Z-Achse verbunden, so darf die Höhe nicht verfahren werden, für "Skalierungsradius unten" und "Skalierungsradius oben" müssen die gleichen Werte angeben werden und im Bild muss die gleiche Position angeklickt werden für "Setze Skalierung obere und untere Position".
 
-####4. Einstellung des Kameraoffsets
+#### 4. Einstellung des Kameraoffsets
 Setze mit dem Werkzeug eine Markierung und nulle das Koordinatensystem  
 Fahre die Markierung in das Fadenkreuz der Kamera und klicke auf 'Bild Offset - Kameraoffset setzen' 
 Nun kann mit den Knöpfen 'Tool -> Cam' und 'Cam -> Tool' zwischen Werkzeug und Kameraposition hin und her gefahren werden.
