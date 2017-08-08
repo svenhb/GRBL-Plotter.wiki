@@ -8,10 +8,10 @@ For the next steps it is recommended to machine a horizontal marker for camera r
 
 
 ### Setup of the camera  
-####1. Selecting the video source 
+#### 1. Selecting the video source 
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_video_de.png)
 
-####2. Setup of the camera rotation
+#### 2. Setup of the camera rotation
 Just change the rotation angle until the picture is exactly horizontally aligned. The horizontal marker-line should be parallel to the cross hairs.  
 ![Adjustment](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate_de.png) 
 ![Adjustment](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate2_de.png)  
@@ -24,7 +24,7 @@ Repeat steps a) and b) until desired accuracy is reached.
 
 Furthermore a 'Homing' must be performed, because the scaling will be saved depending on the machine coordinates.
 The work piece must be marked with markers of known size to be able to scale the grafics on it. In my example I used circles with r=5mm and r=15mm. 
-####3. Adjustment of the Z depending scaling  
+#### 3. Adjustment of the Z depending scaling  
 3.1 Move camera to owest point and click "Teach Lower Position", now click inside the picture to mark the distance from center given in the field "Set teach radius bottom" (in example circle with r=5) 
 ![scale bottom](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_bot_de.png)
 
@@ -34,7 +34,7 @@ Now the scaling will be calculated depending on the machine Z position (not worl
 
 If the camera is not mounted on the Z axis, don't change height when teaching lower and upper scaling radius (both radii must be same) on same picture position.
 
-####4. Adjustment of the camera offset
+#### 4. Adjustment of the camera offset
 Set a marker with the tool and zero the coordinate system  
 Move marker below corss hairs and click on "Teach Offset - Teach camera offset" 
 Now the XY postion can be switched between camera and tool position using the buttons 'Tool -> Cam' and 'Cam -> Tool'.
