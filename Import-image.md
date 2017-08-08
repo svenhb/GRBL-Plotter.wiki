@@ -9,7 +9,7 @@ Check Video below...
 * If needen: adapt wrong colors via "Show Paint dialog"
 * Save picture as png or gif without! transparency or save as bmp
 
-###Setup in GRBL-Plotter
+### Setup in GRBL-Plotter
 * Open reworked picture in GRBL-Plotter - 'Convert Image'
 * Define color which should not be used by a pen via 'Exceptions - Color': click on picture to set color
 * Test result (when given palette is applied) via 'Try colors from palette'
@@ -19,7 +19,7 @@ Check Video below...
 * * 2: Distance in color-hue (0°-360°) + color-saturation + color-brightness
 * palette-color with lowest difference will be taken to draw a pixel
 
-###Export GCode
+### Export GCode
 Tools are sorted by GCode length in descending order (Tool with most data to draw, first)
 
 [![Import an image](https://img.youtube.com/vi/E7_hsu7zYEw/0.jpg)](https://www.youtube.com/watch?v=E7_hsu7zYEw)
