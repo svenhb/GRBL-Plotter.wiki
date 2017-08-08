@@ -9,7 +9,7 @@ Siehe auch Video unten...
 * Falls erforderlichn: Bildfarben über den "Show Paint dialog" anpassen
 * Bild als png oder gif ohne! Transparenz speichern oder als BMP speichern
 
-###Setup in GRBL-Plotter
+### Setup in GRBL-Plotter
 * Öffne überarbeitetes Bild im GRBL-Plotter - 'Erzeuge GCode - Bild umwandeln'
 * Wähle eine Farbe welche nicht als Stiftfarbe genutzt werden soll (z.B. Hintergrund) via 'Ausnahmen - Farbe': Klicke auf die entsprechende Farbe im Bild  
 * Teste das Ergebnis mit verwendeten Palettenfarben via 'Ergebnis zeigen'
@@ -19,7 +19,7 @@ Siehe auch Video unten...
 * * 2: Abstand im Farbton (0°-360°) + Farbsättigung + Helligkeit 
 * Die passendste Palettenfarbe ersetzt die entsprechende Bildfarbe 
 
-###Export GCode
+### Export GCode
 Die Stifte werden nach GCodelänge in absteigender Folge sortiert  
 
 [![Import an image](https://img.youtube.com/vi/E7_hsu7zYEw/0.jpg)](https://www.youtube.com/watch?v=E7_hsu7zYEw)
