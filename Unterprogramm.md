@@ -1,5 +1,5 @@
 # Unterprogramme
-GRBL-Plotter unterstützt nun Unterprogramme M98 und M99. 
+GRBL-Plotter unterstützt nun Unterprogramme M98 und M99.   
 Weitere Infos unter http://cnc-programming-tips.blogspot.nl/2014/11/m97-m98-m99-sub-programs-or-sub-routines.html
 
 Achtung: wenn Autoleveling aktiviert wird, werden alle Unterpogramme vorher aufgelöst, damit die ortsabhängigen Z-Werte eingesetzt werden können.
