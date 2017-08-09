@@ -31,7 +31,7 @@ M99     (end of sub)
 ![Unterprogramm 1](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/subroutine/subroutine_1.png)  
 
 
-### Beispiel Skale:
+### Beispiel Skala:
 ```
 (Zeichne eine Skala auf )
 (dem umfang eines Zylinders)
