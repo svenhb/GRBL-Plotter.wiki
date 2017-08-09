@@ -34,8 +34,8 @@ M99     (end of sub)
 ### Beispiel Skala:
 ```
 (Zeichne eine Skala auf )
-(dem umfang eines Zylinders)
-(auf einer Drehachse)
+(dem Umfang eines Zylinders)
+(mit einer Drehachse)
 G00 Z2
 G00 X0 Y0
 M98 P0090 L4
