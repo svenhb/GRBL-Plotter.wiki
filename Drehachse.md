@@ -23,9 +23,9 @@ Automatisches Setzen der Motorparameter, abhängig von der Auswahl "Achsenersetz
 ![Drehachse Setup2](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/rotary/rotary_setup2_de.png)  
 
 
-#### 1) Original GCode (max. Y beträgt 35.25mm)
-#### 2) Setzen des Werkstückdurchmessers (45mm -> Umfang = 141mm)
-#### 3) Skalierung der Y-Achse auf den Umfang des Werkstückes
-#### 4) Der GCode wurde auf der Y Achse auf 90 (jetzt Grad) gestreckt (Dies entspricht auf dem Umfang den ursprünglichen 35.25mm) 
+1. Original GCode (max. Y beträgt 35.25mm)
+2. Setzen des Werkstückdurchmessers (45mm -> Umfang = 141mm)
+3. Skalierung der Y-Achse auf den Umfang des Werkstückes
+4. Der GCode wurde auf der Y Achse auf 90 (jetzt Grad) gestreckt (Dies entspricht auf dem Umfang den ursprünglichen 35.25mm) 
 ![Drehachse Setup2](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/rotary/rotary_scaling_de.png)  
 
