@@ -2,7 +2,7 @@
 In diesem Beispiel wird die Y-Achse durch eine Drehachse ersetzt (axis substitution) und eine Klopapierrolle mit einem 
 Durchmesser von 45mm bearbeitet.
 
-![Plotter](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/rotary/rotary_axis.png)  
+![Plotter](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/rotary/rotary_axis.jpg)  
 
 
 ### Ablauf
