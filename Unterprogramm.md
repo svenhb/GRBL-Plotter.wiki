@@ -5,7 +5,7 @@ Weitere Infos unter http://cnc-programming-tips.blogspot.nl/2014/11/m97-m98-m99-
 Achtung: wenn Autoleveling aktiviert wird, werden alle Unterpogramme vorher aufgelöst, damit die ortsabhängigen Z-Werte eingesetzt werden können.
 
 ### Beispiel Quadrate:
-'''
+```
 (Test Unterprogramm)
 G0 X10 Y10 Z2 F2000
 M98 P1234       (call sub once)
@@ -27,12 +27,12 @@ G0 Z4
 X1 Y1
 G90
 M99     (end of sub)
-'''
+```
 ![Unterprogramm 1](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/subroutine/subroutine_1.png)  
 
 
 ### Beispiel Skale:
-'''
+```
 (Zeichne eine Skala auf )
 (dem umfang eines Zylinders)
 (auf einer Drehachse)
@@ -72,5 +72,4 @@ G00 Z4
 X-5 Y5
 G90
 M99
-
-'''
+```
