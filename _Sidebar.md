@@ -6,7 +6,7 @@
 * [Bild Import](https://github.com/svenhb/GRBL-Plotter/wiki/Import-Bild)
 
 ### English
-* [Autoleveling](https://github.com/svenhb/GRBL-Plotter/wiki/auto-leveling) 
+* [Auto leveling](https://github.com/svenhb/GRBL-Plotter/wiki/auto-leveling) 
 * [Rotary axis](https://github.com/svenhb/GRBL-Plotter/wiki/rotary-axis) 
 * [Subroutines](https://github.com/svenhb/GRBL-Plotter/wiki/subroutines) 
 * [Camera Setup](https://github.com/svenhb/GRBL-Plotter/wiki/Camera-setup)  
