@@ -29,3 +29,4 @@ Automatisches Setzen der Motorparameter, abhängig von der Auswahl "Achsenersetz
 4. Der GCode wurde auf der Y Achse auf 90 (jetzt Grad) gestreckt (Dies entspricht auf dem Umfang den ursprünglichen 35.25mm) 
 ![Drehachse Setup2](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/rotary/rotary_scaling_de.png)  
 
+[![Rotary axis](https://img.youtube.com/vi/BLRfBk9yIbw/0.jpg)](https://www.youtube.com/watch?v=BLRfBk9yIbw)
