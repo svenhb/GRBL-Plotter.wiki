@@ -25,10 +25,10 @@ Repeat steps a) and b) until desired accuracy is reached.
 Furthermore a 'Homing' must be performed, because the scaling will be saved depending on the machine coordinates.
 The work piece must be marked with markers of known size to be able to scale the grafics on it. In my example I used circles with r=5mm and r=15mm. 
 #### 3. Adjustment of the Z depending scaling  
-3.1 Move camera to owest point and click "Teach Lower Position", now click inside the picture to mark the distance from center given in the field "Set teach radius bottom" (in example circle with r=5) 
-![scale bottom](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_bot_de.png)
+3.1 Move camera to owest point and click "Teach Lower Position", now click inside the picture to mark the distance from center given in the field "Set teach radius bottom" (in example circle with r=5)  
+![scale bottom](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_bot_de.png)  
 
-3.2 Move camera to highest point and click "Teach Upper Position", now click inside the picture to mark the distance from center given in the field "Set teach radius top" (in example circle r=15) 
+3.2 Move camera to highest point and click "Teach Upper Position", now click inside the picture to mark the distance from center given in the field "Set teach radius top" (in example circle r=15)  
 ![scale top](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_top_de.png)  
 Now the scaling will be calculated depending on the machine Z position (not world position).
 
