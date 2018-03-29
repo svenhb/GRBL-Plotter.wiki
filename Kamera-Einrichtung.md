@@ -25,7 +25,7 @@ Wiederhole die Schritte a) und b) bis die gewünschte Genauigkeit erreicht ist.
 
 Außerdem muss ein Homing durchgeführt werden, da die Skalierung abhängig von den Maschinenkoordinaten gespeichert wird.
 Das Werkstück muss nun mit Markierungen bekannter Größe versehen werden um die Grafik darauf zu skalieren. In
-diesem Beispiel sind es zwei Kreise mit r=5mm und r=15mm.
+diesem Beispiel sind es zwei Kreise mit r=5mm und r=15mm.  
 ####3. Einstellung der Z-Abhängigen Vergrößerung  
 3.1 Kamera zum tiefsten Punkt fahren und "Setze Skalierung untere Position" anklicken, nun die in "Skalierungsradius unten" angegebene Entfernung (also den Kreis mit r=5) im Bild markieren 
 ![Skalierung unten](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_scale_bot_de.png)
