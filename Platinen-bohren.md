@@ -1,6 +1,7 @@
 ### Platinen bohren (neu in 1.1.5.0)
 Veränderung des GCodes, für das Bohren von geätzten Platinen, in Offset, Drehung und Skalierung.  
 Die Kamera muss bereits eingestellt sein, bevor die folgenden Schritte zum erwünschten Erfolg führen.  
+Die folgenden Bilder zeigen einen Layout-Ausdruck und keine geätzte Platine.  
 
 #### 1. Bohrdatei laden (z.B. RS485_smd1.drd)
 Lade die Datei z.B. via 'Drag & Drop'    
