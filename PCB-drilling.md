@@ -1,6 +1,7 @@
 ### PCB drilling (new in 1.1.5.0)
 Setup the GCode for drilling an already etched PCB in offset, orientation and scale.  
-The Camera must be setup already to go on with the following steps  
+The Camera must be setup already to go on with the following steps.  
+The following pictures are showing a printout, not a real etched PCB.  
 
 #### 1. Load the drill file (e.g. RS485_smd1.drd)
 Load the file, e.g. by drag and drop  
