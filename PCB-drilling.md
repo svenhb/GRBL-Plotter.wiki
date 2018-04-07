@@ -25,4 +25,5 @@ Press right mouse button, select 'Compensate angle and scale' to rotate and scal
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_6.png )  
     
 Now the system is ready to start drilling  
+### ATTENTION! Before 'Start' set back the coordinate system to G54 ('Tool coord.')  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_7.png )  
