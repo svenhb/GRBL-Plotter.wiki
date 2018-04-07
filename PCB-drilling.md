@@ -3,9 +3,9 @@ The Camera must be setup already to go on with the following steps
 
 #### 1. Load the drill file (e.g. RS485_smd1.drd)
 Load the file, e.g. by drag and drop  
-![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill_1.png | width=400)  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_1.png | width=400)  
 Remove offset, mark 1st teachpoint  
-![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill_2.png | width=400)  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_2.png | width=400)  
 
 #### 2. Setup of the camera rotation
 Just change the rotation angle until the picture is exactly horizontally aligned. The horizontal marker-line should be parallel to the cross hairs.  
