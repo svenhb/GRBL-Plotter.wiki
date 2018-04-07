@@ -3,7 +3,7 @@
 * [Drehachse](https://github.com/svenhb/GRBL-Plotter/wiki/Drehachse) 
 * [Unterprogramme](https://github.com/svenhb/GRBL-Plotter/wiki/Unterprogramme) 
 * [Kamera Setup](https://github.com/svenhb/GRBL-Plotter/wiki/Kamera-Einrichtung)  
-* [Platinen bohren](https://github.com/svenhb/GRBL-Plotter/wiki/Platine-bohren)  
+* [Platinen bohren](https://github.com/svenhb/GRBL-Plotter/wiki/Platinen-bohren)  
 * [Bild Import](https://github.com/svenhb/GRBL-Plotter/wiki/Import-Bild)
 
 ### English
