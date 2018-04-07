@@ -1,0 +1,27 @@
+### Platinen bohren (neu in 1.1.5.0)
+Veränderung des GCodes, für das Bohren von geätzten Platinen, in Offset, Drehung und Skalierung.  
+Die Kamera muss bereits eingestellt sein, bevor die folgenden Schritte zum erwünschten Erfolg führen.  
+
+#### 1. Bohrdatei laden (z.B. RS485_smd1.drd)
+Lade die Datei z.B. via 'Drag & Drop'    
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_1.png )  
+Entferne vorhandenen Offset, markiere die erste Passmarke durch anklicken in der 2D Ansicht   
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_2.png )  
+
+#### 2. Öffne das Kamera Fenster
+Wechsle zu Kamera Koordinaten 'Cam coord.', schalte 'Formerkennung' ein, wenn gewünscht. Benutze andere Filter (Parameter set) wenn die Formerkennung nicht gut ist.  
+Benutzte das Mausrad zum Zoomen, drück die Leertaste um die 2D Ansicht auszublenden.  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_3.png )  
+  
+Drücke die rechte Maustaste, wähle 'Setze aktuelle Pos. als Markerpos.' um den entsprechenden Offset auf das Kamera Koordinaten system anzuwenden.  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_4.png )  
+  
+Zweite Passmarke in der 2D Ansicht des Hauptfensters auswählen.  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_5.png )  
+  
+Fahre zur zweiten Passmarke und zentriere die Markierung.  
+Drücke die rechte Maustaste, wähle 'Winkel und Skalierung ausgleichen' um den GCode entsprechend zu drehen und zu skalieren.  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_6.png )  
+    
+Nun ist der GCode an das Werkstück angepasst.  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_7.png )  
