@@ -35,7 +35,10 @@ Now the scaling will be calculated depending on the machine Z position (not worl
 If the camera is not mounted on the Z axis, don't change height when teaching lower and upper scaling radius (both radii must be same) on same picture position.
 
 #### 4. Adjustment of the camera offset
-Set a marker with the tool and zero the coordinate system  
-Move marker below corss hairs and click on "Teach Offset - Teach camera offset" 
-Now the XY postion can be switched between camera and tool position using the buttons 'Tool -> Cam' and 'Cam -> Tool'.
+Now a separate coordinate system (G59) will be used to switch between tool and camera.  
+- Switch to 'Tool coord.'  
+- Set a marker with the tool on workpiece and zero the coordinate system (zero X and Y axis)   
+- Move marker below cross hairs and click on "Teach Offset - Teach camera offset" 
+- Switch to 'Cam coord.'
+- Now the XY position can be switched between camera and tool position using the buttons 'Tool coord.' and 'Cam coord.'.
 
