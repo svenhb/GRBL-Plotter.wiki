@@ -24,5 +24,6 @@ Fahre zur zweiten Passmarke und zentriere die Markierung.
 Drücke die rechte Maustaste, wähle 'Winkel und Skalierung ausgleichen' um den GCode entsprechend zu drehen und zu skalieren.  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_6.png )  
     
-Nun ist der GCode an das Werkstück angepasst.  
+Jetzt ist der GCode an das Werkstück angepasst.  
+ACHTUNG! Vor dem Start das Koordinatensystem wieder auf G54 setzen ('Tool coord.')  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_7.png )  
