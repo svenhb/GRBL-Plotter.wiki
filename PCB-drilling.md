@@ -18,11 +18,9 @@ Press right mouse button, select 'Set actual pos. to marker pos.' to apply offse
 Select 2nd teachpoint in GUI 2D-view  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_5.png )  
   
-Move to 2nd teachpoint in camera view and center the mark  
-![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_5.png )  
-  
+Move to 2nd teachpoint in camera view and center the mark.  
 Press right mouse button, select 'Compensate angle and scale' to rotate and scale GCode to match 2nd teachpoint.  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_6.png )  
-  
+    
 Now the system is ready to start drilling  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_7.png )  
