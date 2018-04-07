@@ -3,11 +3,19 @@ The Camera must be setup already to go on with the following steps
 
 #### 1. Load the drill file (e.g. RS485_smd1.drd)
 Load the file, e.g. by drag and drop  
-![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_1.png)  
-Remove offset, mark 1st teachpoint  
-![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_2.png)  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_1.png width="400")  
+Remove offset, mark 1st teachpoint by clicking into 2D-view    
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_2.png width="400")  
 
-#### 2. Setup of the camera rotation
+#### 2. Open Camera window and adjust GCode
+Switch to 'Cam coord.', enable shape recognition if needed, select other parameter set is recognition result is not ok.  
+Use mouse wheel to zoom into picture, press 'Space' on key board to hide 2D view  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_3.png width="400")  
+Press right mouse button, select 'Set actual pos. to marker pos.' to apply offset to cam coordinate system.  
+![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_4.png width="400")  
+
+
+
 Just change the rotation angle until the picture is exactly horizontally aligned. The horizontal marker-line should be parallel to the cross hairs.  
 ![Adjustment](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate_de.png) 
 ![Adjustment](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/cam_setup_rotate2_de.png)  
