@@ -36,7 +36,6 @@ If the camera is not mounted on the Z axis, don't change height when teaching lo
 
 #### 4. Adjustment of the camera offset
 Now a separate coordinate system (G59) will be used to switch between tool and camera.  
-### ATTENTION! Before 'Start' set back the coordinate system to G54 ('Tool coord.')  
 - Switch to 'Tool coord.'  
 - Set a marker with the tool on workpiece and zero the coordinate system (zero X and Y axis)   
 - Move marker below cross hairs and click on "Teach Offset - Teach camera offset" 
