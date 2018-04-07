@@ -25,5 +25,5 @@ Drücke die rechte Maustaste, wähle 'Winkel und Skalierung ausgleichen' um den 
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_6.png )  
     
 Jetzt ist der GCode an das Werkstück angepasst.  
-ACHTUNG! Vor dem Start das Koordinatensystem wieder auf G54 setzen ('Tool coord.')  
+### ACHTUNG! Vor dem Start das Koordinatensystem wieder auf G54 setzen ('Tool coord.')  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_7.png )  
