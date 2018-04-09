@@ -1,8 +1,12 @@
 ### Platinen bohren (neu in 1.1.5.0)
-Veränderung des GCodes, für das Bohren von geätzten Platinen, in Offset, Drehung und Skalierung.  
+Modifizierung des GCodes, für das Bohren von geätzten Platinen, in Offset, Drehung und Skalierung.  
 Die Kamera muss bereits eingestellt sein, bevor die folgenden Schritte zum erwünschten Erfolg führen.  
 Die folgenden Bilder zeigen einen Layout-Ausdruck und keine geätzte Platine.  
-
+  
+#### Beschreibung
+Im GCode werden nacheinander zwei Passmarken ausgewählt (sie sollten möglichst weit voneinander entfernt sein) und Positionen im Kamerabild zugeordnet. Mit dieser Zuordnung wird der GCode gedreht und skaliert um Code und Kamerabild übereinander zu legen.  
+Für eine automatische Erkennung von Passmarken müssen diese rund oder rechteckig sein - ohne wegführende Leiterbahnen.  
+  
 #### 1. Bohrdatei laden (z.B. RS485_smd1.drd)
 Lade die Datei z.B. via 'Drag & Drop'    
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_1.png )  
