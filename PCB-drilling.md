@@ -2,7 +2,11 @@
 Setup the GCode for drilling an already etched PCB in offset, orientation and scale.  
 The Camera must be setup already to go on with the following steps.  
 The following pictures are showing a printout, not a real etched PCB.  
-
+  
+#### Description
+Inside the GCode, two teachpoints (fiducials) needs to be selected (they should be as far away from each other as possible) and assigned in the camera view. With this assignment the code will be rotated and scaled to match the camera view.  
+For an automatic recognition of teachpoints they must be round or rectangular - without any conductor track.  
+  
 #### 1. Load the drill file (e.g. RS485_smd1.drd)
 Load the file, e.g. by drag and drop  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_1.png )  
