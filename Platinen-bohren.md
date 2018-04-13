@@ -15,7 +15,7 @@ Entferne vorhandenen Offset, markiere die erste Passmarke durch anklicken in der
 
 #### 2. Öffne das Kamera Fenster
 Wechsle zu Kamera Koordinaten 'Cam coord.', schalte 'Formerkennung' ein, wenn gewünscht. Benutze andere Filter (Parameter set) wenn die Formerkennung nicht gut ist.  
-Benutzte das Mausrad zum Zoomen, drück die Leertaste um die 2D Ansicht auszublenden.  
+Benutzte das Mausrad zum Zoomen, drücke die Leertaste um die 2D Ansicht auszublenden und die Zentrierung besser zu beurteilen.  
 ![Select video source](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/PCB_drill/PCB_drill_3.png )  
   
 Drücke die rechte Maustaste, wähle 'Setze aktuelle Pos. als Markerpos.' um den entsprechenden Offset auf das Kamera Koordinaten system anzuwenden.  
