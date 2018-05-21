@@ -20,4 +20,10 @@ Beispiel: Eine Schrittweite von 10 benötigt eine Geschwindigkeit von 1200, um e
 Eine optionale vierte Achse (anderer grbl branch) nutzt die gleichen Einstellungen wie die Z Achse.  
 ### Achtung: die 'Calc. best speed' Knöpfe habe keine Funktion
 
-
+### Gamepad  
+Im Setup-Tab des Gamepad wird der gedrückte Gamepad-Knopf grün angezeigt, um die Zuordnung zu vereinfachen.  
+  
+Zu jedem Knopf kann man zuordnen
+* eine Datei (mit Pfad) welche GCode enthält
+* eine oder mehrere Zeile GCode, Zeilen durch ';' getrennt
+* Spezielle Befehle wie auf dem Tab beschrieben für Homing, Start der Übertragung oder Feed-Rate Override
