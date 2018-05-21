@@ -20,4 +20,10 @@ E.g. a step-with of 10 results to a feed rate of 1200, to avoid halting I choose
 An optional 4th axis (other grbl branch) uses same settings as the Z axis.  
 ### Note: the 'Calc. best speed' buttons are disabled
 
+### Game pad  
+Check button number of your game pad just by pressing a button, in the setup tab the corresponding field will light in green.  
+To each button you can assign  
+* a file (with path) containing GCode to process
+* one ore more lines with GCodes, lines are seperated by ';'
+* special commands as described on the tab for homing, start streaming or feed rate override  
 
