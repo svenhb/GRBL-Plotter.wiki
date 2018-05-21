@@ -16,9 +16,11 @@ Für jede Geschwindigkeitsoption (Pos 1 bis 5, von innen nach aussen) muss die S
 Um ein Stocken der Bewegung zu vermeiden ist eine 'Überlappung' der Befehle empfohlen: der nächste Fahrbefehl muss gesendet werden, bevor der vorherige beendet ist.  
 Um das zu erreichen muss zur gewünschten Schrittweite die benötigte Geschwindigkeit berechnet werden: die Geschwindigkeit muss ca. Schrittweite*60/0,5 mm/min sein.  
 Beispiel: Eine Schrittweite von 10 benötigt eine Geschwindigkeit von 1200, um ein Stocken zu vermeiden habe 1000 für den Standardwert gewählt.  
+#### Achtung: die 'Calc. best speed' Knöpfe habe keine Funktion
    
+#### Achtung: die maximale Geschwindigkeit durch die grbl Settings $110 bis $112 begrenzt sein.
+
 Eine optionale vierte Achse (anderer grbl branch) nutzt die gleichen Einstellungen wie die Z Achse.  
-### Achtung: die 'Calc. best speed' Knöpfe habe keine Funktion
 
 ### Gamepad  
 Im Setup-Tab des Gamepad wird der gedrückte Gamepad-Knopf grün angezeigt, um die Zuordnung zu vereinfachen.  
