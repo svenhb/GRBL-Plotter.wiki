@@ -16,9 +16,11 @@ For each feed rate option (Pos 1 to 5, from inner to outer border of control) th
 To avoid a halting movement, an 'overlap' is recommended: the next movement command must be sent before the previous movement is finished.  
 To do so, set a desired step with an calculate the needed feed rate: the feed rate must be almost step-with*60/0.5 mm/min.   
 E.g. a step-with of 10 results to a feed rate of 1200, to avoid halting I choose 1000 for the default setup.  
+#### Note: the 'Calc. best speed' buttons are disabled
    
+#### Note: the maximum travel speed is limited by the grbl Settings $110 to $112.
+
 An optional 4th axis (other grbl branch) uses same settings as the Z axis.  
-### Note: the 'Calc. best speed' buttons are disabled
 
 ### Game pad  
 Check button number of your game pad just by pressing a button, in the setup tab, the corresponding field will light in green.  
