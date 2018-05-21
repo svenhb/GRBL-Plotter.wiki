@@ -30,3 +30,5 @@ To each button you can assign
 * one ore more lines with GCodes, lines are seperated by ';'
 * special commands as described on the tab for homing, start streaming or feed rate override  
 
+Don't forget to enable the game pad at the upper left check box.
+#### Note: real control is enabled after closing the setup window
