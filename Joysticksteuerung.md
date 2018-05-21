@@ -29,3 +29,6 @@ Zu jedem Knopf kann man zuordnen
 * eine Datei (mit Pfad) welche GCode enthält
 * eine oder mehrere Zeile GCode, Zeilen durch ';' getrennt
 * Spezielle Befehle wie auf dem Tab beschrieben für Homing, Start der Übertragung oder Feed-Rate Override
+ 
+Nicht vergessen das Gamepad freizugeben mit der Checkbox oben-links.
+#### Achtung: die Steuerung is erst freigegeben, wenn das Setup-Fenster geschlossen wurde
