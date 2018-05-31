@@ -4,7 +4,8 @@
 A NO (normally open) switch, connected to ground and A5, is what we need. (Or when using a NC (normally closed) switch change $6=1)    
 * Be sure the max. speed settings $110, $111, $112 are not too high - causing step loss  
 * A homing of the machine is recommended   
-* Run the surface scan  
+* Find the needed travel range downwards for the Z axis. Manual probing can be started via the command G38.3 Z-5 (probe toward workpiece, stop on contact), where Z-5 the max. travel deepth defines. If the probe is not triggered until z-5, a deepth of -5 will be assumed.
+* Setup and run the surface scan  
 ### The Probe
 Some examples of DIY probes:  
 ![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
