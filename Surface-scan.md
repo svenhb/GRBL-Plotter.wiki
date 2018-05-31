@@ -3,8 +3,8 @@
 * Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
 A NO (normally open) switch, connected to ground and A5, is what we need. (Or when using a NC (normally closed) switch, change $6=1).  
 **Note:** if the probe is triggered, the Z axis needs some time and distance to decelerate, which could cause mechnical stress to your probe-switch (depending on mounting).  
-Z trigger ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
-Z stop ![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
+Z position by probe trigger -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
+Z position after stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
 
 * Be sure the max. speed settings $110, $111, $112 are not too high - causing step loss  
 * A homing of the machine is recommended   
@@ -30,7 +30,7 @@ Some examples of DIY probes:
 ### During the surface scan
 * The main window shows the scan grid in yellow  
 * The depth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
-* Because the final deepth-range is not known during the surface scan the result picture looks strange.   
+* Because the final depth-range is not known during the surface scan the result picture looks strange at the beginning.   
 * If the probe-switch is still triggered when the next probing started, an error occurs and the scan will be aborted.  
 **Alarm 4** "Probe fail. The probe is not in the expected initial state before starting probe cycle, where G38.2 and G38.3 is not triggered and G38.4 and G38.5 is triggered."  
 **Error 9** "G-code locked out during alarm or jog state" - because there are still commands in the queue.    
@@ -44,4 +44,7 @@ All G1 movements will be converted to tiny line-segments
 The interpolated Z-value from the height map will be applied to each line-segment  
 **Note:** any line-segment outside the height map area will be set to Zmax of the height map (lowest depth).
 
-
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan9.jpg" height="320"> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan4.jpg" height="320"> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan5.jpg" height="320">   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan3.jpg"> 
