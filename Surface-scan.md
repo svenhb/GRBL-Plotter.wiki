@@ -1,9 +1,12 @@
 # Surface scan  
-How to get the height information of a work piece.   
+### How to get the height information of a work piece.   
 * Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface   
 * Do a homing of your machine, because height information will be safed in world coordinates   
 * Run the surface scan  
 ### The Probe   
+Some examples of DIY probes:  
+![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
+1) with micro-switch, 2), 3) using a needle, 4), 5) made of brass   
 
 
 The machine can be controlled via 
