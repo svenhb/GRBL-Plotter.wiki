@@ -9,6 +9,7 @@
 
 ### English
 * [Joystick control](https://github.com/svenhb/GRBL-Plotter/wiki/joystick-control) 
+* [Surface scan](https://github.com/svenhb/GRBL-Plotter/wiki/surface-scan) 
 * [Auto leveling](https://github.com/svenhb/GRBL-Plotter/wiki/auto-leveling) 
 * [Rotary axis](https://github.com/svenhb/GRBL-Plotter/wiki/rotary-axis) 
 * [Subroutines](https://github.com/svenhb/GRBL-Plotter/wiki/subroutines) 
