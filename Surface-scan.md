@@ -13,5 +13,7 @@ Some examples of DIY probes:
 1 with micro-switch, 2, 3 using a needle, 4, 5 made of brass    
 
 ### Setup of the surface scan
-Open the surface scan windo via Machine Control - Surface scan.   
+* Open the surface scan windo via [Machine control - Surface scan].   
+![Surface scan](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan.jpg)  
+* Define the area to scan the height profile via lower-left and upper-right edge, or via lower-left edge and X- and Y-dimension.  
 
