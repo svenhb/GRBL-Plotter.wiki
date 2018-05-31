@@ -1,7 +1,8 @@
 # Surface scan  
 ### How to get the height information of a work piece.   
-* Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface   
-* Do a homing of your machine, because height information will be safed in world coordinates   
+* Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
+A NO (normally open) switch, connected to ground and A5, is what we need.     
+* A homing of the machine is recommended   
 * Run the surface scan  
 ### The Probe   
 Some examples of DIY probes:  
