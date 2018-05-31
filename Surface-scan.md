@@ -18,7 +18,7 @@ Some examples of DIY probes:
 ![Surface scan](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan1.jpg)  
 * Define the area where to scan the height profile via lower-left and upper-right edge, or via lower-left edge and X- and Y-dimension.  
 * Set "Grid size X and Y" the distance from one to the next measurement point in units (mm)  
-* Set "Max deepth" the needed deepth for probing before abort a specific probing  
+* Set "Max depth" the needed depth for probing before abort a specific probing  
 * Set "Save height" above the work piece. Note: as less travel way the Z axis has, as faster the surface scan is.  
 * Finally set "Probing speed Z" the speed of the downwards movement. The upwards speed is defined by the $112 setup, because "G0" is used.  
 * Be sure the probe is above the work piece and Z coordinate is set to zero  
@@ -26,7 +26,7 @@ Some examples of DIY probes:
 
 ### During the surface scan
 * The main window shows the scan grid in yellow  
-* The deepth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
+* The depth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
 * Because the final deepth-range is not known during the surface scan the result picture looks strange.   
 * If the probe-switch is still triggered when the next probing started, an error occurs and the scan will be aborted.  
 **Alarm 4** "Probe fail. The probe is not in the expected initial state before starting probe cycle, where G38.2 and G38.3 is not triggered and G38.4 and G38.5 is triggered."  
@@ -39,6 +39,6 @@ Be sure height map is greater than GCode object!
 All circles (G2, G3) will be converted to tiny line-segments 
 All G1 movements will be converted to tiny line-segments 
 The interpolated Z-value from the height map will be applied to each line-segment  
-**Note:** any line-segment outside the height map area will be set to Zmax of the height map.
+**Note:** any line-segment outside the height map area will be set to Zmax of the height map (lowest depth).
 
 
