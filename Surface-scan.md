@@ -21,4 +21,12 @@ Some examples of DIY probes:
 * Set "Max deepth" the needed deepth for probing before abort a specific probing  
 * Set "Save height" above the work piece. Note: as less travel way the Z axis has, as faster the surface scan is.  
 * Finally set "Probing speed Z" the speed of the downwards movement. The upwards speed is defined by the $112 setup, because "G0" is used.  
+* Be sure the probe is above the work piece and Z coordinate is set to zero  
+* Start the surface scan via "Generate Height Map"  
+
+### During the surface scan
+* The deepth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
+* Because the final deepth-range is not known during the surface scan the result picture looks strange.   
+* After finishing the surface scan, the picture will be updated with the correct color-range and interpolated values (steps will be smoothed)  
+
 
