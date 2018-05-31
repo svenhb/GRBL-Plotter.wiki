@@ -2,6 +2,7 @@
 ### How to get the height information of a work piece.   
 * Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
 A NO (normally open) switch, connected to ground and A5, is what we need.     
+* Be sure the max. speed settings $110, $111, $112 are not too high - causing step loss  
 * A homing of the machine is recommended   
 * Run the surface scan  
 ### The Probe   
