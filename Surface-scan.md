@@ -33,5 +33,11 @@ Some examples of DIY probes:
 **Error 9** "G-code locked out during alarm or jog state" - because there are still commands in the queue.    
 ### After the surface scan
 * After finishing the surface scan, the picture will be updated with the correct color-range and interpolated values (steps will be smoothed)  
+* The offset to the max. measured Z value can be reomved from all measure points via "set max. value = 0"   
+* The generated height map can be applied to an already loaded GCode. 
+All circles (G2, G3) will be converted to tiny line-segments 
+All G1 movements will be converted to tiny line-segments 
+The interpolated Z-value from the height map will be applied to each line-segment  
+Note: 
 
 
