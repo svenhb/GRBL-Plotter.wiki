@@ -25,8 +25,12 @@ Some examples of DIY probes:
 * Start the surface scan via "Generate Height Map"  
 
 ### During the surface scan
+* The main window shows the scan grid in yellow  
 * The deepth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
 * Because the final deepth-range is not known during the surface scan the result picture looks strange.   
+* If the probe-switch is still triggered when the next probing started, an error occurs and the scan will be aborted.  
+Alarm 4 "Probe fail. The probe is not in the expected initial state before starting probe cycle, where G38.2 and G38.3 is not triggered and G38.4 and G38.5 is triggered."  
+Error 9 "G-code locked out during alarm or jog state"   
 ### After the surface scan
 * After finishing the surface scan, the picture will be updated with the correct color-range and interpolated values (steps will be smoothed)  
 
