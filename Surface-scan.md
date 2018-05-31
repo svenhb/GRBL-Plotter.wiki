@@ -17,8 +17,8 @@ Some examples of DIY probes:
 * Open the surface scan window via [Machine control - Surface scan].   
 ![Surface scan](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan1.jpg)  
 * Define the area where to scan the height profile via lower-left and upper-right edge, or via lower-left edge and X- and Y-dimension.  
-* Set the distance from one to the next measurement point via "Grid size" in units (mm)  
-* Set the needed deepth for probing before abort a specific probing  
-* Set the safe height above the work piece. Note: as less travel way the Z axis has, as faster the surface scan is.  
-* Finally set the speed of the probing (moving downwards speed). The upwards speed is defined by the $110 setup, because "G0" is used.  
+* Set "Grid size X and Y" the distance from one to the next measurement point in units (mm)  
+* Set "Max deepth" the needed deepth for probing before abort a specific probing  
+* Set "Save height" above the work piece. Note: as less travel way the Z axis has, as faster the surface scan is.  
+* Finally set "Probing speed Z" the speed of the downwards movement. The upwards speed is defined by the $112 setup, because "G0" is used.  
 
