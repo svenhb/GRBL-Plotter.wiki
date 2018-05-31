@@ -8,7 +8,7 @@ A NO (normally open) switch, connected to ground and A5, is what we need.
 ### The Probe
 Some examples of DIY probes:  
 ![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
-1) with micro-switch, 2), 3) using a needle, 4), 5) made of brass   
+1 with micro-switch, 2, 3 using a needle, 4, 5 made of brass    
 
 
 The machine can be controlled via 
