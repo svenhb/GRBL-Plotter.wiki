@@ -27,6 +27,7 @@ Some examples of DIY probes:
 ### During the surface scan
 * The deepth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
 * Because the final deepth-range is not known during the surface scan the result picture looks strange.   
+### After the surface scan
 * After finishing the surface scan, the picture will be updated with the correct color-range and interpolated values (steps will be smoothed)  
 
 
