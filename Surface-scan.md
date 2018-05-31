@@ -3,6 +3,9 @@
 * Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
 A NO (normally open) switch, connected to ground and A5, is what we need. (Or when using a NC (normally closed) switch, change $6=1).  
 **Note:** if the probe is triggered, the Z axis needs some time and distance to decelerate, which could cause mechnical stress to your probe-switch (depending on mounting).  
+Z trigger ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
+Z stop ![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
+
 * Be sure the max. speed settings $110, $111, $112 are not too high - causing step loss  
 * A homing of the machine is recommended   
 * Find the needed travel range downwards for the Z axis. Manual probing can be started via the command "G38.3 Z-5 F200" (probe toward workpiece, stop on contact), where Z-5 a max. travel depth of 5 units (mm) defines with a speed of 200. If the probe is not triggered until -5, a depth of -5 will be assumed.   
