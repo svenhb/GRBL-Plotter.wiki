@@ -1,6 +1,6 @@
-# Surface scan  
-### How to get the height information of a work piece.   
-* Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
+# Höhenprofil scannen  
+### Aufnahme des Höhenprofils eines Werkstücks   
+* Es muss ein Messtaster an die CNC Maschine Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
 A NO (normally open) switch, connected to ground and A5, is what we need. (Or when using a NC (normally closed) switch, change $6=1).  
 **Note:** if the probe is triggered, the Z axis needs some time and distance to decelerate, which could cause mechnical stress to your probe-switch (depending on mounting).  
 Z position by probe trigger -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
