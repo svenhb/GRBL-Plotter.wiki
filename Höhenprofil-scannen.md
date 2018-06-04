@@ -48,3 +48,5 @@ The interpolated Z-value from the height map will be applied to each line-segmen
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan4.jpg" height="220"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan5.jpg" height="220">   
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan3.jpg"> 
+
+[3D](http://svenhb.bplaced.net/content_3D/pfennig2.html)
