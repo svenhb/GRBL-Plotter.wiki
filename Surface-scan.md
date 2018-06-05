@@ -12,7 +12,7 @@ Z position after stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/b
 With the manual triggered probing you can check the difference between Z position where the probe was triggered (check output in COM window) and the final stop position (check position in main window).   
 * Setup and run the surface scan to get a height map   
 * Apply height map to GCode to do auto leveling   
-* Or export height map for further use   
+* Or export height map for further use as STL or X3D (soon)     
 
 ### The Probe
 Some examples of DIY probes:  
@@ -55,7 +55,8 @@ The interpolated Z-value from the height map will be applied to each line-segmen
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan3.jpg">   
    
 ### Export of height map as X3D model
-It took almost 9 hours to probe 32761 points in 0.1 mm resolution for this coin  
+It took almost 9 hours to probe 32761 points in 0.1 mm resolution for this coin.  
+Z axis was stretched by factor 100 before export to X3D.  
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan11.jpg" height="180">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan10.jpg" height="180">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan12.jpg" height="180">   
