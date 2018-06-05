@@ -10,7 +10,10 @@ Z position after stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/b
 * A homing of the machine is recommended   
 * Find the needed travel range downwards for the Z axis. Manual probing can be started via the command "G38.3 Z-5 F200" (probe toward workpiece, stop on contact), where Z-5 a max. travel depth of 5 units (mm) defines with a speed of 200. If the probe is not triggered until -5, a depth of -5 will be assumed.   
 With the manual triggered probing you can check the difference between Z position where the probe was triggered (check output in COM window) and the final stop position (check position in main window).   
-* Setup and run the surface scan  
+* Setup and run the surface scan to get a height map   
+* Apply height map to GCode to do auto leveling   
+* Or export height map for further use   
+
 ### The Probe
 Some examples of DIY probes:  
 ![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
@@ -43,8 +46,16 @@ All circles (G2, G3) will be converted to tiny line-segments
 All G1 movements will be converted to tiny line-segments 
 The interpolated Z-value from the height map will be applied to each line-segment  
 **Note:** any line-segment outside the height map area will be set to Zmax of the height map (lowest depth).
-
+   
+### Getting height map data
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan9.jpg" height="220"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan4.jpg" height="220"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan5.jpg" height="220">   
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan3.jpg"> 
+  
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan3.jpg">   
+   
+### Export of height map as X3D model
+It took almost 9 hours to probe 32761 points in 0.1 mm resolution for this coin  
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan11.jpg" height="220">   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan10.jpg" height="220">   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan12.jpg" height="220">   
