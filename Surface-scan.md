@@ -56,6 +56,6 @@ The interpolated Z-value from the height map will be applied to each line-segmen
    
 ### Export of height map as X3D model
 It took almost 9 hours to probe 32761 points in 0.1 mm resolution for this coin  
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan11.jpg" height="200">   
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan10.jpg" height="200">   
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan12.jpg" height="200">   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan11.jpg" height="180">   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan10.jpg" height="180">   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan12.jpg" height="180">   
