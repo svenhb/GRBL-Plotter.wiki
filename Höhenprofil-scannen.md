@@ -1,6 +1,6 @@
 # Höhenprofil scannen  
 ### Aufnahme des Höhenprofils eines Werkstücks   
-* Es muss ein Messtaster an die CNC Maschine gebaut werden, welcher den "Probe" Pin von grbl triggert (A5 at arduino) wenn die Oberfläche des Werkstücks berührt wird.
+* Es muss ein Messtaster an die CNC Maschine gebaut werden, welcher den "Probe" Pin von grbl triggert (A5 beim Arduino) wenn die Oberfläche des Werkstücks berührt wird.
 Ein NO (normally open) Taster, verbunden mit Masse und A5, wird benötigt. (Oder wenn ein NC (normally closed) Taster verwendet wird, ändere Setting $6=1).  
 **Achtung:** wenn der Messtaster auslöst benötigt die Z Achse noch etwas Zeit und Weg um abzubremsen und anzuhalten, das kann mechanischen Stress am Messtaster verursachen (je nach Befestigung).  
 Z Position an welcher der Messtaster ausgelöst hat -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
@@ -8,13 +8,14 @@ Z Position nach Stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/bl
 
 * Die max. Geschwindikeiten $110, $111, $112 sollten nicht zu groß sein um Schrittverluste zu vermeiden  
 * Ein Homing der Maschine wird empfohlen   
-* Find the needed travel range downwards for the Z axis. Manual probing can be started via the command "G38.3 Z-5 F200" (probe toward workpiece, stop on contact), where Z-5 a max. travel depth of 5 units (mm) defines with a speed of 200. If the probe is not triggered until -5, a depth of -5 will be assumed.   
-With the manual triggered probing you can check the difference between Z position where the probe was triggered (check output in COM window) and the final stop position (check position in main window).   
-* Setup and run the surface scan  
-### The Probe
-Some examples of DIY probes:  
+* Es muss der nötige Fahrweg der Z Achse nach unten ermittelt werden. 
+Manuelles Probing kann mit dem Befehl "G38.3 Z-5 F200" (probe toward workpiece, stop on contact) gestartet werden, mit Z-5 als max. Fahrweg nach unten von 5 Units (mm) und einer Geschwindigkeit von 200. Wenn der Messtaster nicht auslöst bis Z=-5 eine Tiefe von -5 wird angenommen.   
+Mit dem manuell ausgeführten Probing kann auch der Unterschied zwischen der Z Position wenn der Messtaster auslöst (siehe Meldung im COM Fenster) und der Stop Position überprüft werden (siehe Position im Hauptfenster).   
+* Setup und starte das Scannen des Höhenprofils  
+### Der Messtaster
+Beispiele selbstgebauter Messtaster:  
 ![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
-1 with micro-switch, 2, 3 using a needle, 4, 5 made of brass    
+1 mit Mikroschalter, 2, 3 mit Nadel, 4, 5 aus Messing    
 
 ### Setup of the surface scan
 * Open the surface scan window via [Machine control - Surface scan].   
