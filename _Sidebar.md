@@ -1,5 +1,6 @@
 ### Deutsch  
 * [Joysticksteuerung](https://github.com/svenhb/GRBL-Plotter/wiki/joysticksteuerung) 
+* [Höhenprofil scannen](https://github.com/svenhb/GRBL-Plotter/wiki/Höhenprofil-scannen) 
 * [Autoleveling](https://github.com/svenhb/GRBL-Plotter/wiki/Autoleveling) 
 * [Drehachse](https://github.com/svenhb/GRBL-Plotter/wiki/Drehachse) 
 * [Unterprogramme](https://github.com/svenhb/GRBL-Plotter/wiki/Unterprogramme) 
