@@ -1,13 +1,13 @@
 # Höhenprofil scannen  
 ### Aufnahme des Höhenprofils eines Werkstücks   
-* Es muss ein Messtaster an die CNC Maschine Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
-A NO (normally open) switch, connected to ground and A5, is what we need. (Or when using a NC (normally closed) switch, change $6=1).  
-**Note:** if the probe is triggered, the Z axis needs some time and distance to decelerate, which could cause mechnical stress to your probe-switch (depending on mounting).  
-Z position by probe trigger -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
-Z position after stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
+* Es muss ein Messtaster an die CNC Maschine gebaut werden, welcher den "Probe" Pin von grbl triggert (A5 at arduino) wenn die Oberfläche des Werkstücks berührt wird.
+Ein NO (normally open) Taster, verbunden mit Masse und A5, wird benötigt. (Oder wenn ein NC (normally closed) Taster verwendet wird, ändere Setting $6=1).  
+**Achtung:** wenn der Messtaster auslöst benötigt die Z Achse noch etwas Zeit und Weg um abzubremsen und anzuhalten, das kann mechanischen Stress am Messtaster verursachen (je nach Befestigung).  
+Z Position an welcher der Messtaster ausgelöst hat -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
+Z Position nach Stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
 
-* Be sure the max. speed settings $110, $111, $112 are not too high - causing step loss  
-* A homing of the machine is recommended   
+* Die max. Geschwindikeiten $110, $111, $112 sollten nicht zu groß sein um Schrittverluste zu vermeiden  
+* Ein Homing der Maschine wird empfohlen   
 * Find the needed travel range downwards for the Z axis. Manual probing can be started via the command "G38.3 Z-5 F200" (probe toward workpiece, stop on contact), where Z-5 a max. travel depth of 5 units (mm) defines with a speed of 200. If the probe is not triggered until -5, a depth of -5 will be assumed.   
 With the manual triggered probing you can check the difference between Z position where the probe was triggered (check output in COM window) and the final stop position (check position in main window).   
 * Setup and run the surface scan  
@@ -47,6 +47,12 @@ The interpolated Z-value from the height map will be applied to each line-segmen
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan9.jpg" height="220"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan4.jpg" height="220"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan5.jpg" height="220">   
+  
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan3.jpg"> 
-
-[3D](http://svenhb.bplaced.net/content_3D/pfennig2.html)
+   
+### Export des Höhenprofils als X3D Model
+Für ein Raster von 181 * 181 = 32761 Punkten in 0,1 mm Abstand wurden fast 9 Stunden benötigt.   
+Vor dem X3D Export wurde die max. Z-Tiefe beschnitten und die Z Achse mit dem Faktor 100 gestreckt.   
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan11.jpg" height="180">
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan10.jpg" height="180">
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan12.jpg" height="180">   
