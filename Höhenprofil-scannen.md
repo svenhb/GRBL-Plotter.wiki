@@ -23,27 +23,28 @@ Beispiele selbstgebauter Messtaster:
 * Setze die zu scannende Fläche über den unteren-linken und oberen-rechten Eckpunkt oder den unteren-linken Eckpunkt und die Kantenlängen.  
 * Setze "Grid size X and Y", der Abstand zwischen zwei Abtastpunkten in Units (mm)  
 * Setze "Max. Tiefe", die max. Tiefe für das Probing bevor abgebrochen wird  
-* Setze "Sichere Höhe" über dem Werkstück. Achtung: je geringer der Fahrweg der Z Achse ist, desto schneller wird das Oberflächenprofil aufgenommen.  
-* Finally set "Probing speed Z" the speed of the downwards movement. The upwards speed is defined by the $112 setup, because "G0" is used.  
-* Be sure the probe is above the work piece and Z coordinate is set to zero  
-* Start the surface scan via "Generate Height Map"  
+* Setze "Sichere Höhe" über dem Werkstück. 
+Achtung: je geringer der Fahrweg der Z Achse ist, desto schneller wird das Oberflächenprofil aufgenommen.  
+* Mit "Probing speed Z" legt man die Geschwindigkeit für das Runterfahren fest. Die Hochfahrgeschwindigkeit ist über $112 im Setup festgelgt, da der Befehl "G0" benutzt wird.
+* Stelle sicher, dass der Messtaster über dem Werkstück steht und die Z Koordinate auf Null steht.  
+* Starte das Scannen mit "Generate Height Map"  
 
-### During the surface scan
-* The main window shows the scan grid in yellow  
-* The depth will be measured from the lower-left to the upper-right point, line by line, raster-point by raster-point.  
-* Because the final depth-range is not known during the surface scan the result picture looks strange at the beginning.   
-* If the probe-switch is still triggered when the next probing started, an error occurs and the scan will be aborted.  
+### Während des Höhenprofilscanns
+* Das Hauptfenster zeigt das Scannraster in gelb  
+* Die Tiefe wird von unten-links nach oben-rechts, Zeile für Zeile, Punkt für Punkt aufgenommen.  
+* Da der finale Tiefenbereich anfangs nicht bekannt ist, ist die Farbverteilung etwas merkwürdig.   
+* Wenn der Messtaster auslöst vor dem Start einer Probe, vor dem Runterfahren, wird ein Fehler ausgelöst und der Scann abgebrochen.  
 **Alarm 4** "Probe fail. The probe is not in the expected initial state before starting probe cycle, where G38.2 and G38.3 is not triggered and G38.4 and G38.5 is triggered."  
 **Error 9** "G-code locked out during alarm or jog state" - because there are still commands in the queue.    
-### After the surface scan
-* After finishing the surface scan, the picture will be updated with the correct color-range and interpolated values (steps will be smoothed)  
-* The offset to the max. measured Z value can be reomved from all measure points via "set max. value = 0"   
-* The generated height map can be applied to an already loaded GCode. 
-Be sure height map is greater than GCode object!  
-All circles (G2, G3) will be converted to tiny line-segments 
-All G1 movements will be converted to tiny line-segments 
-The interpolated Z-value from the height map will be applied to each line-segment  
-**Note:** any line-segment outside the height map area will be set to Zmax of the height map (lowest depth).
+### Nach dem Höhenprofilscann
+* Nach Beendigung des Scanns wird das Bild upgedatet und im richtigen Farbbereich dargestellt.  
+* Der Offset zum max. Z Wert kann entfernt werden mit "set max. value = 0"   
+* Das Höhenprofil kann auf einen bereits geladenen GCode angewendet werden. 
+Das GCode Objekt muss innerhalb des Höhenrasters liegen!  
+Alle Kreisbögen (G2, G3) werden in Liniensegmente umgewandelt 
+Alle G1 Bewegungen werden in kleine Liniensegmente unterteilt 
+Jedes Liniensegment erhält den interpolierte Z Wert aus dem Höhenprofil 
+**Achtung:** jedes Liniensegment auserhalb des Höhenrasters bekommt den Zmax Wert zugeordnet (geringste Tiefe).
 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan9.jpg" height="220"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan4.jpg" height="220"> 
