@@ -12,12 +12,14 @@ Z Position nach Stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/bl
 Manuelles Probing kann mit dem Befehl "G38.3 Z-5 F200" (probe toward workpiece, stop on contact) gestartet werden, mit Z-5 als max. Fahrweg nach unten von 5 Units (mm) und einer Geschwindigkeit von 200. Wenn der Messtaster nicht auslöst bis Z=-5 eine Tiefe von -5 wird angenommen.   
 Mit dem manuell ausgeführten Probing kann auch der Unterschied zwischen der Z Position wenn der Messtaster auslöst (siehe Meldung im COM Fenster) und der Stop Position überprüft werden (siehe Position im Hauptfenster).   
 * Setup und starte das Scannen des Höhenprofils  
+* Wende das Höhenprofil auf geladenen GCode an (Autoleveling)  
+* Oder exportiere das Höhenprofils als STL oder X3D Datei  
 ### Der Messtaster
 Beispiele selbstgebauter Messtaster:  
 ![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
 1 mit Mikroschalter, 2, 3 mit Nadel, 4, 5 aus Messing    
 
-### Setup des Höhenprofilscanns
+### Setup des Höhenprofilscans
 * Öffne das Fenster via [Maschine - Höhenprofil aufnehmen].   
 ![Surface scan](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan1.jpg)  
 * Setze die zu scannende Fläche über den unteren-linken und oberen-rechten Eckpunkt oder den unteren-linken Eckpunkt und die Kantenlängen.  
@@ -29,8 +31,8 @@ Achtung: je geringer der Fahrweg der Z Achse ist, desto schneller wird das Oberf
 * Stelle sicher, dass der Messtaster über dem Werkstück steht und die Z Koordinate auf Null steht.  
 * Starte das Scannen mit "Generate Height Map"  
 
-### Während des Höhenprofilscanns
-* Das Hauptfenster zeigt das Scannraster in gelb  
+### Während des Höhenprofilscans
+* Das Hauptfenster zeigt das Scan raster in gelb  
 * Die Tiefe wird von unten-links nach oben-rechts, Zeile für Zeile, Punkt für Punkt aufgenommen.  
 * Da der finale Tiefenbereich anfangs nicht bekannt ist, ist die Farbverteilung etwas merkwürdig.   
 * Wenn der Messtaster auslöst vor dem Start einer Probe, vor dem Runterfahren, wird ein Fehler ausgelöst und der Scann abgebrochen.  
