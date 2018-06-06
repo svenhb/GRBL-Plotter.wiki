@@ -4,7 +4,8 @@
 Ein NO (normally open) Taster, verbunden mit Masse und A5, wird benötigt. (Oder wenn ein NC (normally closed) Taster verwendet wird, ändere Setting $6=1).  
 **Achtung:** wenn der Messtaster auslöst benötigt die Z Achse noch etwas Zeit und Weg um abzubremsen und anzuhalten, das kann mechanischen Stress am Messtaster verursachen (je nach Befestigung).  
 Z Position an welcher der Messtaster ausgelöst hat -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
-Z Position nach Stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
+Z Position nach Stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)  
+Schwimmende Aufhängung: https://youtu.be/UWsjam4jfIQ 
 
 * Die max. Geschwindikeiten $110, $111, $112 sollten nicht zu groß sein um Schrittverluste zu vermeiden  
 * Ein Homing der Maschine wird empfohlen   
