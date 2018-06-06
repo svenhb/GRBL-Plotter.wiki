@@ -5,7 +5,7 @@ A NO (normally open) switch, connected to ground and A5, is what we need. (Or wh
 **Note:** if the probe is triggered, the Z axis needs some time and distance to decelerate, which could cause mechnical stress to your probe-switch (depending on mounting).  
 Z position by probe trigger -13.654: ![Z triggered](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_trigger.jpg)   
 Z position after stop -13.794:![Z stop](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/z_halt.jpg)   
-
+Floating fixture: https://youtu.be/UWsjam4jfIQ  
 * Be sure the max. speed settings $110, $111, $112 are not too high - causing step loss  
 * A homing of the machine is recommended   
 * Find the needed travel range downwards for the Z axis. Manual probing can be started via the command "G38.3 Z-5 F200" (probe toward workpiece, stop on contact), where Z-5 a max. travel depth of 5 units (mm) defines with a speed of 200. If the probe is not triggered until -5, a depth of -5 will be assumed.   
