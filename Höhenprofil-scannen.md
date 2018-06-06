@@ -17,13 +17,13 @@ Beispiele selbstgebauter Messtaster:
 ![probes](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/probes.jpg)   
 1 mit Mikroschalter, 2, 3 mit Nadel, 4, 5 aus Messing    
 
-### Setup of the surface scan
-* Open the surface scan window via [Machine control - Surface scan].   
+### Setup des Höhenprofilscanns
+* Öffne das Fenster via [Maschine - Höhenprofil aufnehmen].   
 ![Surface scan](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan1.jpg)  
-* Define the area where to scan the height profile via lower-left and upper-right edge, or via lower-left edge and X- and Y-dimension.  
-* Set "Grid size X and Y" the distance from one to the next measurement point in units (mm)  
-* Set "Max depth" the needed depth for probing before abort a specific probing  
-* Set "Save height" above the work piece. Note: as less travel way the Z axis has, as faster the surface scan is.  
+* Setze die zu scannende Fläche über den unteren-linken und oberen-rechten Eckpunkt oder den unteren-linken Eckpunkt und die Kantenlängen.  
+* Setze "Grid size X and Y", der Abstand zwischen zwei Abtastpunkten in Units (mm)  
+* Setze "Max. Tiefe", die max. Tiefe für das Probing bevor abgebrochen wird  
+* Setze "Sichere Höhe" über dem Werkstück. Achtung: je geringer der Fahrweg der Z Achse ist, desto schneller wird das Oberflächenprofil aufgenommen.  
 * Finally set "Probing speed Z" the speed of the downwards movement. The upwards speed is defined by the $112 setup, because "G0" is used.  
 * Be sure the probe is above the work piece and Z coordinate is set to zero  
 * Start the surface scan via "Generate Height Map"  
