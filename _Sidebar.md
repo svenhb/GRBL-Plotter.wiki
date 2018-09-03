@@ -17,4 +17,5 @@
 * [Subroutines](https://github.com/svenhb/GRBL-Plotter/wiki/subroutines) 
 * [Camera Setup](https://github.com/svenhb/GRBL-Plotter/wiki/Camera-setup)  
 * [PCB drilling](https://github.com/svenhb/GRBL-Plotter/wiki/PCB-drilling)  
-* [Image Import](https://github.com/svenhb/GRBL-Plotter/wiki/Import-image)
+* [Image Import](https://github.com/svenhb/GRBL-Plotter/wiki/Import-image)  
+* [Drag tool compensation](https://github.com/svenhb/GRBL-Plotter/wiki/Drag-tool-compensation)
