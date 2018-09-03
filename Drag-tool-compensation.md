@@ -1,6 +1,6 @@
 # Drag tool compensation  
 To take account of the behavior of a brush not to follow the gcode path exactly:  
-![Brush](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/DragToolBrush.png)   
+![Brush](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/DragToolBrush.jpg)   
 A compensation is needed:  
 ![Compensation](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/DragToolCompensation.png)   
 * The yellow path shows the orginal graphics  
