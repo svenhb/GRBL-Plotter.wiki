@@ -1,0 +1,104 @@
+# Image import Vers. 1.2.1.    
+The main problem when importing images is the color assignment: each image color must be assigned a limited number of tool (pen) colors, so called color quantization. 
+Some image filters from AForge were implemented with realtime update to improove the color quantization.
+To cover wavy edges in horizontal drawing mode, a surrounding outline can be drawn. Note: when "outline" is enabled, the image processing
+works internally with up to 5x resolution for a smooth outline, which slows down the real-time update.
+
+Internally the color processing works with three images:
+* 'original' image from loading, stays untouched - Keep the button "Original" pressed to check image.
+* 'adjusted' image shows the result after applying all filters to the original image.
+* 'result' image simulates the plotter output, white background shows areas where no tool will be applied - Keep the button "Preview" pressed to check result.
+  
+  
+#### Open Image via file dialog, drag & drop or copy & paste.  
+Example picture was copied & pasted from google picture search result "keith haring flying devil".  
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImport2.png" title="Image Import" align="left" width="500">    
+
+#### After loading an image, the first tab shows some information:  
+* amount of colors (original image)  
+  - Note: JPG images usually have many more colors than obviously visible, due to compression artifacts  
+* Size of original and result image  
+.    
+.    
+.     
+.     
+.    
+    
+### Tab 1    
+<table><tr><td valign="top">
+Use predefined settings to convert image:<br>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab1.png" title="Image Import Tab 1" align="left">  </td><td>
+   
+* Comic - few colors   
+  - preset brightness, contrast, gamma   
+  - reduce amount of colors to amount of tool-colors using  [AForge 'color quantiziser'] 
+ (http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
+    which exceeds the setted occurence in %  
+  - set exception color to white (otherwise white background would be replaced by brightest color in tool-table - e.g. 'apricot')    
+  - remove isolated pixels  
+  - finally use color replacing 'Distance in RGB space'   
+  
+* Graphic - many colors  
+  - apply [AForge 'Posterize'](http://www.aforgenet.com/framework/docs/html/e2047cea-f07d-6ded-acaa-1d71fbe8f5b3.htm) filter 
+  - finally use color replacing 'Distance in color hue, saturation and brightness' (HSV color range)  
+  
+* Image - dark background  
+  - set saturation  
+  - apply [AForge 'channel filtering'](http://www.aforgenet.com/framework/docs/html/e053df99-306d-1bbe-52ec-44f327fe789b.htm) to set dark areas to black  
+  - set exception color to black  
+  - uncheck "Draw outline" to save processing time  
+  
+* Contour
+  - set grayscale mode  
+  - apply [AForge 'Edge filter'](http://www.aforgenet.com/framework/docs/html/84de24c4-699d-6469-4948-c617c9338554.htm)  
+  - set adjusted image to new original image  
+  - invert image  
+  - set max. colors to two  
+  
+Or do manual settings on the corresponding tabs  
+</td></tr></table>
+
+### Tab 2    
+<table><tr><td>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab2.png" title="Image Import Tab 2" align="left"></td><td valign="top">
+Set the dimension and pen width of the result image   
+</td></tr></table>
+   
+### Tab 3   
+<table><tr><td>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab3.png" title="Image Import Tab 3" align="left"></td><td valign="top">
+Apply some filters    
+</td></tr></table>
+   
+### Tab 4   
+<table><tr><td> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab4.png" title="Image Import Tab 4" align="left"></td><td valign="top">
+Set color quantization and deselect tools   
+</td></tr></table>
+  
+  
+### Tab 5    
+<table><tr><td> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5" align="left"></td><td valign="top">
+Finally check gcode parameters for conversion.    
+</td></tr></table>
+
+ 
+### Examples   
+(first image, 'Comic' preset and deselected colors yellow and red, Output width = 100, resolution = 1):  
+<table><tr><td> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" align="left"></td><td>    
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult5.png" title="Image Import Tab 2" height="200"></td><td valign="top">
+horizontal   </td></tr></table>  
+
+<table><tr><td> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult1.png" title="Image Import Tab 2" height="200" align="left">   </td><td>     
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult2.png" title="Image Import Tab 2" height="200" align="left">  </td><td>      
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult3.png" title="Image Import Tab 2" height="200" ></td><td>    
+horizontal with outline <br><br>
+outline only    </td></tr></table>  
+
+<table><tr><td>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" align="left"></td><td> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult6.png" title="Image Import Tab 2" height="200" align="left"></td><td>
+diagonal</td></tr></table>  
