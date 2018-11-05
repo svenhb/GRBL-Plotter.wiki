@@ -12,27 +12,24 @@ Internally the color processing works with three images:
   
 #### Open Image via file dialog, drag & drop or copy & paste.  
 Example picture was copied & pasted from google picture search result "keith haring flying devil".  
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImport2.png" title="Image Import" align="left" width="500">    
+<table><tr><td>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImport2.png" title="Image Import" align="left" width="500"></td><td valign="top">    
 
 #### After loading an image, the first tab shows some information:  
 * amount of colors (original image)  
   - Note: JPG images usually have many more colors than obviously visible, due to compression artifacts  
 * Size of original and result image  
-.    
-.    
-.     
-.     
-.    
-    
+</td></tr></table>
+  
+      
 ### Tab 1    
-<table><tr><td valign="top">
+<table><tr><td valign="top" width="207px">
 Use predefined settings to convert image:<br>
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab1.png" title="Image Import Tab 1" align="left">  </td><td>
    
 * Comic - few colors   
   - preset brightness, contrast, gamma   
-  - reduce amount of colors to amount of tool-colors using  [AForge 'color quantiziser'] 
- (http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
+  - reduce amount of colors to amount of tool-colors using [AForge 'color quantiziser'](http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
     which exceeds the setted occurence in %  
   - set exception color to white (otherwise white background would be replaced by brightest color in tool-table - e.g. 'apricot')    
   - remove isolated pixels  
