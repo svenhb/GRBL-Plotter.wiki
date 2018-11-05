@@ -18,6 +18,7 @@ Example picture was copied & pasted from google picture search result "keith har
 #### After loading an image, the first tab shows some information:  
 * amount of colors (original image)  
   - Note: JPG images usually have many more colors than obviously visible, due to compression artifacts  
+* Amount of tools in tool table (= amount of possible colors)   
 * Size of original and result image  
 </td></tr></table>
   
