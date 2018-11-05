@@ -58,19 +58,19 @@ Or do manual settings on the corresponding tabs
 ### Tab 2    
 <table><tr><td>
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab2.png" title="Image Import Tab 2" align="left"></td><td valign="top">
-Set the dimension and pen width of the result image   
+Set the dimension and resolution (= pen width) of the result image.    
 </td></tr></table>
    
 ### Tab 3   
 <table><tr><td>
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab3.png" title="Image Import Tab 3" align="left"></td><td valign="top">
-Apply some filters    
+Apply some filters.      
 </td></tr></table>
    
 ### Tab 4   
 <table><tr><td> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab4.png" title="Image Import Tab 4" align="left"></td><td valign="top">
-Set color quantization and deselect tools   
+Set final color quantization and deselect colors (= tools) if not needed.  
 </td></tr></table>
   
   
