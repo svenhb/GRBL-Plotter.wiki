@@ -78,24 +78,25 @@ Set final color quantization and deselect colors (= tools) if not needed.
 <table><tr><td> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5" align="left"></td><td valign="top">
 Finally check gcode parameters for conversion.    
+Note: using "Draw outline" causes image processing with up 5x higher resolution to get smooth outline path. This will slow down the realtime update.
 </td></tr></table>
 
  
 ### Examples   
 (first image, 'Comic' preset and deselected colors yellow and red, Output width = 100, resolution = 1):  
 <table><tr><td> 
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" align="left"></td><td>    
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" ></td><td>    
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult5.png" title="Image Import Tab 2" height="200"></td><td valign="top">
 horizontal   </td></tr></table>  
 
 <table><tr><td> 
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult1.png" title="Image Import Tab 2" height="200" align="left">   </td><td>     
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult2.png" title="Image Import Tab 2" height="200" align="left">  </td><td>      
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult1.png" title="Image Import Tab 2" height="200">   </td><td>     
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult2.png" title="Image Import Tab 2" height="200" >  </td><td>      
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult3.png" title="Image Import Tab 2" height="200" ></td><td>    
 horizontal with outline <br><br>
 outline only    </td></tr></table>  
 
 <table><tr><td>
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" align="left"></td><td> 
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult6.png" title="Image Import Tab 2" height="200" align="left"></td><td>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" ></td><td> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult6.png" title="Image Import Tab 2" height="200" ></td><td>
 diagonal</td></tr></table>  
