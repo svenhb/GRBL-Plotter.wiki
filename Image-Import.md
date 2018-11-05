@@ -25,7 +25,7 @@ Example picture was copied & pasted from google picture search result "keith har
 ### Tab 1    
 <table><tr><td valign="top" width="207px">
 Use predefined settings to convert image:<br>
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab1.png" title="Image Import Tab 1" align="left">  </td><td>
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab1.png" title="Image Import Tab 1" >  </td><td>
    
 * Comic - few colors   
   - preset brightness, contrast, gamma   
@@ -56,28 +56,28 @@ Or do manual settings on the corresponding tabs
 </td></tr></table>
 
 ### Tab 2    
-<table><tr><td>
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab2.png" title="Image Import Tab 2" align="left"></td><td valign="top">
+<table><tr><td width="422px">
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab2.png" title="Image Import Tab 2" ></td><td valign="top">
 Set the dimension and resolution (= pen width) of the result image.    
 </td></tr></table>
    
 ### Tab 3   
-<table><tr><td>
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab3.png" title="Image Import Tab 3" align="left"></td><td valign="top">
+<table><tr><td width="222px">
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab3.png" title="Image Import Tab 3" ></td><td valign="top">
 Apply some filters.      
 </td></tr></table>
    
 ### Tab 4   
-<table><tr><td> 
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab4.png" title="Image Import Tab 4" align="left"></td><td valign="top">
+<table><tr><td width="422px"> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab4.png" title="Image Import Tab 4" ></td><td valign="top">
 Set final color quantization and deselect colors (= tools) if not needed.  
 </td></tr></table>
   
   
 ### Tab 5    
-<table><tr><td> 
-<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5" align="left"></td><td valign="top">
-Finally check gcode parameters for conversion.    
+<table><tr><td width="422px"> 
+<img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5"  ></td><td valign="top">
+Finally check gcode parameters for conversion. <br>   
 Note: using "Draw outline" causes image processing with up 5x higher resolution to get smooth outline path. This will slow down the realtime update.
 </td></tr></table>
 
