@@ -6,7 +6,7 @@
 * [Unterprogramme](https://github.com/svenhb/GRBL-Plotter/wiki/Unterprogramme) 
 * [Kamera Setup](https://github.com/svenhb/GRBL-Plotter/wiki/Kamera-Einrichtung)  
 * [Platinen bohren](https://github.com/svenhb/GRBL-Plotter/wiki/Platinen-bohren)  
-* [Bild Import](https://github.com/svenhb/GRBL-Plotter/wiki/Image-import)
+* [Bild Import](https://github.com/svenhb/GRBL-Plotter/wiki/Bild-import)
 
 ### English
 * [Joystick control](https://github.com/svenhb/GRBL-Plotter/wiki/joystick-control) 
