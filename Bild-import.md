@@ -31,28 +31,28 @@ Es können vordefinierte Einstellungen für die Konvertierung verwendet werden:<
    
 * Comic - wenige Farben   
   - Voreinstellung von Helligkeit, Kontrast und Gamma   
-  - Reduzierung der Farbanzahl auf Anzahl in Werkzeugliste unter Verwendung von [AForge 'color quantiziser'](http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
-    which exceeds the setted occurence in %  
-  - set exception color to white (otherwise white background would be replaced by brightest color in tool-table - e.g. 'apricot')    
-  - remove isolated pixels  
-  - finally use color replacing 'Distance in RGB space'   
+  - Reduzierung und Ersetzung der Farban auf Farben aus Werkzeugliste unter Verwendung von [AForge 'color quantiziser'](http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
+    die Anzahl ergibt sich aus dem vorgegebenen Mindestvorkommen in %  
+  - Setzte die Ausnahmefarbe auf weiß (ansonsten würde weißer Hintergrund durch die hellste Farbe in der Werkzeugliste ersetzt, z.B. 'apricot')    
+  - Löschung einzelner Pixel  
+  - Farbersetzungsmode 'Abstand im RGB Farbraum'   
   
 * Grafik - viele Farben  
-  - apply [AForge 'Posterize'](http://www.aforgenet.com/framework/docs/html/e2047cea-f07d-6ded-acaa-1d71fbe8f5b3.htm) filter 
-  - finally use color replacing 'Distance in color hue, saturation and brightness' (HSV color range)  
+  - Anwendung des  [AForge 'Posterize'](http://www.aforgenet.com/framework/docs/html/e2047cea-f07d-6ded-acaa-1d71fbe8f5b3.htm) Filter 
+  - Farbersetzungsmode 'Abstand in Farbwert, Helligkeit Sättigung' (HSV Farbraum)  
   
 * Bild - dunkler Hintergrund  
-  - set saturation  
-  - apply [AForge 'channel filtering'](http://www.aforgenet.com/framework/docs/html/e053df99-306d-1bbe-52ec-44f327fe789b.htm) to set dark areas to black  
-  - set exception color to black  
-  - uncheck "Draw outline" to save processing time  
+  - Voreinstellung der Sättigung  
+  - Anwendung der [AForge 'channel filtering'](http://www.aforgenet.com/framework/docs/html/e053df99-306d-1bbe-52ec-44f327fe789b.htm) um dunklen Hintergrund auf schwarz zu setzen   
+  - Setzte die Ausnahmefarbe auf schwarz  
+  - Abwählen der "Umrandung zeichnen" Option um Zeit zu sparen    
   
 * Kontur
-  - set grayscale mode  
-  - apply [AForge 'Edge filter'](http://www.aforgenet.com/framework/docs/html/84de24c4-699d-6469-4948-c617c9338554.htm)  
-  - set adjusted image to new original image  
-  - invert image  
-  - set max. colors to two  
+  - Setze Graustufenmpode  
+  - Anwendung des [AForge 'Edge filter'](http://www.aforgenet.com/framework/docs/html/84de24c4-699d-6469-4948-c617c9338554.htm)  
+  - Setze modifiziertes Bild als neues Originalbild  
+  - Invertierung des Bildes  
+  - Max. Farbanzahl = 2  
   </td></tr></table>
 
 ### Tab 2    
