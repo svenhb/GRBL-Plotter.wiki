@@ -3,32 +3,31 @@ Das größte Problem beim Bildimport ist die Farbzuordnung: jeder Bildfarbe muss
 Einige AForge Bildfilter wurden mit einer Echtzeit-Aktualisierung implementiert, um die Farbquantisierung zu verbessern.
 Um wellenförmige Kanten im horizontalen Zeichenmodus zu überdecken, kann eine umgebende Kontur gezeichnet werden. Hinweis: Wenn "Aussenkontur" aktiviert ist, erfolgt die Bildverarbeitung intern mit einer bis zu 5x höheren Auflösung um eine glatte Kontur zu erzeugen, dies verlangsamt das Echtzeit-Aktualisierung.
 
-Intern wird mit drei Bildspeichern gearbeitet
-Internally the color processing works with three images:
-* 'original' image from loading, stays untouched - Keep the button "Original" pressed to check image.
-* 'adjusted' image shows the result after applying all filters to the original image.
-* 'result' image simulates the plotter output, white background shows areas where no tool will be applied - Keep the button "Preview" pressed to check result.
+Intern wird mit drei Bildspeichern gearbeitet:
+* 'original' Bild, welches geladen wurde, bleibt unverändert - Halte den Knopf "Original" gedrückt um es zu sehen.
+* 'adjusted' Bild zeigt das Ergebnis nach Anwendung der ausgewählten Filter auf das original Bild.
+* 'result' Bild simuliert die Plotterausgabe, weißer Hintergrund zeigt Bereiche wo kein 'Werkzeug' verwendet wird - Halte den Knopf 'Vorschau' gedrückt um das ergebnis zu sehen.
   
   
-#### Open Image via file dialog, drag & drop or copy & paste.  
-Example picture was copied & pasted from google picture search result "keith haring flying devil".  
+#### Öffne eine Bild über den Dateidialog, drag & drop oder copy & paste.  
+Das Beispielbild wurde per copy & paste von der Googlebildersuche nach "keith haring flying devil" importiert.  
 <table><tr><td>
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImport2.png" title="Image Import" align="left" width="640"></td><td valign="top">    
 
-#### After loading an image, the first tab shows some information:  
-* amount of colors (original image)  
-  - Note: JPG images usually have many more colors than obviously visible, due to compression artifacts  
-* Number of pens (= amount of tools/colors in tool table)   
-* Size of original and result image  
+#### Nach dem Laden des Bildes werden folgende Informationen angezeigt:  
+* Anzahl der Farben im Originalbild  
+  - Hinweis: JPG Bilder beinhalten normalerweise wesentlich mehr Farben als offensichtlich Erkennbar, wegen der Kompressionsartefakte.  
+* Anzahl der verfügbaren Stifte (Number of pens = Anzahl der Werkzeuge / Farben in der Werkzeugliste)   
+* Größe der Original und Ergebnisbilder  
 </td></tr></table>
   
       
 ### Tab 1    
 <table><tr><td valign="top" width="207px">
-Use predefined settings to convert image:<br>
+Es können vordefinierte Einstellungen für die Konvertierung verwendet werden:<br>
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab1.png" title="Image Import Tab 1" >  </td><td>
    
-* Comic - few colors   
+* Comic - wenige Farben   
   - preset brightness, contrast, gamma   
   - reduce amount of colors to amount of tool-colors using [AForge 'color quantiziser'](http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
     which exceeds the setted occurence in %  
@@ -36,68 +35,66 @@ Use predefined settings to convert image:<br>
   - remove isolated pixels  
   - finally use color replacing 'Distance in RGB space'   
   
-* Graphic - many colors  
+* Grafik - viele Farben  
   - apply [AForge 'Posterize'](http://www.aforgenet.com/framework/docs/html/e2047cea-f07d-6ded-acaa-1d71fbe8f5b3.htm) filter 
   - finally use color replacing 'Distance in color hue, saturation and brightness' (HSV color range)  
   
-* Image - dark background  
+* Bild - dunkler Hintergrund  
   - set saturation  
   - apply [AForge 'channel filtering'](http://www.aforgenet.com/framework/docs/html/e053df99-306d-1bbe-52ec-44f327fe789b.htm) to set dark areas to black  
   - set exception color to black  
   - uncheck "Draw outline" to save processing time  
   
-* Contour
+* Kontur
   - set grayscale mode  
   - apply [AForge 'Edge filter'](http://www.aforgenet.com/framework/docs/html/84de24c4-699d-6469-4948-c617c9338554.htm)  
   - set adjusted image to new original image  
   - invert image  
   - set max. colors to two  
-  
-Or do manual settings on the corresponding tabs  
-</td></tr></table>
+  </td></tr></table>
 
 ### Tab 2    
 <table><tr><td width="422px">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab2.png" title="Image Import Tab 2" ></td><td valign="top">
-Set the dimension and resolution (= pen width) of the result image.    
+Einstellung der Bildgröße und Auflösung (= Stiftbreite).    
 </td></tr></table>
    
 ### Tab 3   
 <table><tr><td width="222px">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab3.png" title="Image Import Tab 3" ></td><td valign="top">
-Apply some filters.      
+Anwendung verschiedener Filter.      
 </td></tr></table>
    
 ### Tab 4   
 <table><tr><td width="422px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab4.png" title="Image Import Tab 4" ></td><td valign="top">
-Set final color quantization and deselect colors (= tools) if not needed.  
+Einstellung zur finalen Farbquantisierung und Abwählen von Farben (= Werkzeugen).  
 </td></tr></table>
   
   
 ### Tab 5    
 <table><tr><td width="422px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5"  ></td><td valign="top">
-Finally check gcode parameters for conversion. <br>   
-Note: using "Draw outline" causes image processing with up to 5x higher resolution to get smooth outline path. This will slow down the realtime update.
+Abschließend können die GCode parameter für die Umwandlung gesetzt werden.. <br>   
+Hinweis: bei Verwendung von "Zeichne Kontur" wird intern mit einer bis zu 5x höheren Auflösung gearbeitet um eine glatte Kontur zu erreichen. Dies bremst die Echtzeit-Aktualisierung.   
 </td></tr></table>
 
  
-### Examples   
-(first image, 'Comic' preset and deselected colors yellow and red, Output width = 100, resolution = 1):  
+### Beispiele   
+(erstes Bild, 'Comic' Voreinstellung, Abwahl von gelb und rot, Bildbreite = 100, Auflösung = 1):  
 <table><tr><td width="250px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" ></td><td width="250px">    
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult5.png" title="Image Import Tab 2" height="200"></td><td valign="top">
-horizontal   </td></tr></table>  
+Horizontal   </td></tr></table>  
 
 <table><tr><td width="250px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult1.png" title="Image Import Tab 2" height="200">   </td><td width="250px">     
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult2.png" title="Image Import Tab 2" height="200" >  </td><td width="250px">      
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult3.png" title="Image Import Tab 2" height="200" ></td><td>    
-horizontal with outline <br><br>
-outline only    </td></tr></table>  
+Horizontal mit Kontur <br><br>
+Nur Kontur    </td></tr></table>  
 
 <table><tr><td width="250px">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" ></td><td width="250px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult6.png" title="Image Import Tab 2" height="200" ></td><td>
-diagonal</td></tr></table>  
+Diagonal</td></tr></table>  
