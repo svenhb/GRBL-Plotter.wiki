@@ -1,7 +1,9 @@
 # Bildimport Vers. 1.2.1.    
-Das größte Problem beim Bildimport ist die Farbzuordnung: jeder Bildfarbe muss eine begrenzte Anzahl von Werkzeugfarben (Stift) zugewiesen werden, die sogenannte Farbquantisierung.
-Einige AForge Bildfilter wurden mit einer Echtzeit-Aktualisierung implementiert, um die Farbquantisierung zu verbessern.
-Um wellenförmige Kanten im horizontalen Zeichenmodus zu überdecken, kann eine umgebende Kontur gezeichnet werden. Hinweis: Wenn "Aussenkontur" aktiviert ist, erfolgt die Bildverarbeitung intern mit einer bis zu 5x höheren Auflösung um eine glatte Kontur zu erzeugen, dies verlangsamt das Echtzeit-Aktualisierung.
+Das größte Problem beim Bildimport ist die Farbzuordnung: jeder Bildfarbe muss eine begrenzte Anzahl von Werkzeugfarben (Stifte) zugeordnet werden, die sogenannte Farbquantisierung.  
+Einige AForge Bildfilter wurden mit einer Echtzeit-Aktualisierung implementiert, um die Farbquantisierung zu verbessern.  
+Um wellenförmige Kanten im horizontalen Zeichenmodus zu überdecken, kann eine umgebende Kontur gezeichnet werden.  
+ 
+Hinweis: Wenn "Aussenkontur" aktiviert ist, erfolgt die Bildverarbeitung intern mit einer bis zu 5x höheren Auflösung um eine glatte Kontur zu erzeugen, dies verlangsamt die Echtzeit-Aktualisierung.
 
 Intern wird mit drei Bildspeichern gearbeitet:
 * 'original' Bild, welches geladen wurde, bleibt unverändert - Halte den Knopf "Original" gedrückt um es zu sehen.
@@ -76,7 +78,7 @@ Einstellung zur finalen Farbquantisierung und Abwählen von Farben (= Werkzeugen
 <table><tr><td width="422px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5"  ></td><td valign="top">
 Abschließend können die GCode parameter für die Umwandlung gesetzt werden.. <br>   
-Hinweis: bei Verwendung von "Zeichne Kontur" wird intern mit einer bis zu 5x höheren Auflösung gearbeitet um eine glatte Kontur zu erreichen. Dies bremst die Echtzeit-Aktualisierung.   
+Hinweis: bei Verwendung von "Aussenkontur" wird intern mit einer bis zu 5x höheren Auflösung gearbeitet um eine glatte Kontur zu erreichen. Dies bremst die Echtzeit-Aktualisierung.   
 </td></tr></table>
 
  
