@@ -3,7 +3,7 @@ Das größte Problem beim Bildimport ist die Farbzuordnung: jeder Bildfarbe muss
 Einige AForge Bildfilter wurden mit einer Echtzeit-Aktualisierung implementiert, um die Farbquantisierung zu verbessern.  
 Um wellenförmige Kanten im horizontalen Zeichenmodus zu überdecken, kann eine umgebende Kontur gezeichnet werden.  
  
-Hinweis: Wenn "Aussenkontur" aktiviert ist, erfolgt die Bildverarbeitung intern mit einer bis zu 5x höheren Auflösung um eine glatte Kontur zu erzeugen, dies verlangsamt die Echtzeit-Aktualisierung.
+Hinweis: Wenn "Umrandung zeichnen" aktiviert ist, erfolgt die Bildverarbeitung intern mit einer bis zu 5x höheren Auflösung um eine glatte Kontur zu erzeugen, dies verlangsamt die Echtzeit-Aktualisierung.
 
 Intern wird mit drei Bildspeichern gearbeitet:
 * 'original' Bild, welches geladen wurde, bleibt unverändert - Halte den Knopf "Original" gedrückt um es zu sehen.
@@ -30,8 +30,8 @@ Es können vordefinierte Einstellungen für die Konvertierung verwendet werden:<
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab1.png" title="Image Import Tab 1" >  </td><td>
    
 * Comic - wenige Farben   
-  - preset brightness, contrast, gamma   
-  - reduce amount of colors to amount of tool-colors using [AForge 'color quantiziser'](http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
+  - Voreinstellung von Helligkeit, Kontrast und Gamma   
+  - Reduzierung der Farbanzahl auf Anzahl in Werkzeugliste unter Verwendung von [AForge 'color quantiziser'](http://www.aforgenet.com/framework/docs/html/f5216194-b2d6-be30-929a-dd91706d1173.htm)   
     which exceeds the setted occurence in %  
   - set exception color to white (otherwise white background would be replaced by brightest color in tool-table - e.g. 'apricot')    
   - remove isolated pixels  
@@ -70,15 +70,15 @@ Anwendung verschiedener Filter.
 ### Tab 4   
 <table><tr><td width="422px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab4.png" title="Image Import Tab 4" ></td><td valign="top">
-Einstellung zur finalen Farbquantisierung und Abwählen von Farben (= Werkzeugen).  
+Einstellung zur finalen Farbersetzung (Farbquantisierung) und Abwählen von Farben (= Werkzeugen).  
 </td></tr></table>
   
   
 ### Tab 5    
 <table><tr><td width="422px"> 
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportTab5.png" title="Image Import Tab 5"  ></td><td valign="top">
-Abschließend können die GCode parameter für die Umwandlung gesetzt werden.. <br>   
-Hinweis: bei Verwendung von "Aussenkontur" wird intern mit einer bis zu 5x höheren Auflösung gearbeitet um eine glatte Kontur zu erreichen. Dies bremst die Echtzeit-Aktualisierung.   
+Abschließend können die GCode Parameter für die Umwandlung gesetzt werden. <br>   
+Hinweis: bei Verwendung von "Umrandung zeichnen" wird intern mit einer bis zu 5x höheren Auflösung gearbeitet um eine glatte Kontur zu erreichen. Dies bremst die Echtzeit-Aktualisierung.   
 </td></tr></table>
 
  
@@ -93,8 +93,8 @@ Horizontal   </td></tr></table>
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult1.png" title="Image Import Tab 2" height="200">   </td><td width="250px">     
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult2.png" title="Image Import Tab 2" height="200" >  </td><td width="250px">      
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult3.png" title="Image Import Tab 2" height="200" ></td><td>    
-Horizontal mit Kontur <br><br>
-Nur Kontur    </td></tr></table>  
+Horizontal mit Umrandung <br><br>
+Nur Umrandung    </td></tr></table>  
 
 <table><tr><td width="250px">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/ImageImport/ImageImportResult4.png" title="Image Import Tab 2" height="200" ></td><td width="250px"> 
