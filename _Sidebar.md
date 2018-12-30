@@ -9,6 +9,7 @@
 * [Bild Import](https://github.com/svenhb/GRBL-Plotter/wiki/Bild-import)
 
 ### English
+* [GCode Editor](https://github.com/svenhb/GRBL-Plotter/wiki/gcode-editor) 
 * [Joystick control](https://github.com/svenhb/GRBL-Plotter/wiki/joystick-control) 
 * [Keyboard control](https://github.com/svenhb/GRBL-Plotter/wiki/keyboard-control) 
 * [DIY control](https://github.com/svenhb/GRBL-Plotter/wiki/DIY-control) 
