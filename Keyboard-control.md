@@ -19,6 +19,7 @@ Change green marker in control to select step size and speed:
 - Z-- via Page Down
   
 ## Content of hotkeys.xml 
+I hope the key-words for "action" are meaningful enough and default assignments are user-friendly.  
 ```xml
 <?xml version="1.0"?>
 <hotkeys name="GRBL-Plotter default">
@@ -57,9 +58,9 @@ Change green marker in control to select step size and speed:
   <bind keydata="Space, Control, Alt"	action="StreamStop" />
   <bind keydata="S, Control, Alt"	action="StreamCheck" />
 
-  <bind keydata="F10"	    action="ToggleSpindle" />
-  <bind keydata="F11"	    action="ToggleCoolant" />
-  <bind keydata="F12"	    action="ToggleToolInSpindle" />
+  <bind keydata="F10"	        action="ToggleSpindle" />
+  <bind keydata="F11"	        action="ToggleCoolant" />
+  <bind keydata="F12"	        action="ToggleToolInSpindle" />
 
   <bind keydata="D1, Control"	action="OverrideFeedDec10" />
   <bind keydata="D2, Control"	action="OverrideFeedDec1" />
