@@ -1,5 +1,5 @@
 # GCode Editor
-The used component "Fast Colored TextBox" to display the GCode, supports a lot of hotkeys for text manipulation:  
+The used component [Fast Colored TextBox](https://www.codeproject.com/Articles/161871/%2FArticles%2F161871%2FFast-Colored-TextBox-for-syntax-highlighting-2) to display the GCode, supports a lot of hotkeys for text manipulation:  
 
 * Left, Right, Up, Down, Home, End, PageUp, PageDown - moves caret
 * Shift+(Left, Right, Up, Down, Home, End, PageUp, PageDown) - moves caret with selection
