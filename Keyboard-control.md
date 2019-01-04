@@ -24,13 +24,13 @@ Change green marker in control to select step size and speed:
 <hotkeys name="GRBL-Plotter default">
 
 <!-- Jog commands will only be sent if any virtual joystick control is focused -->
-  <bind keydata="Left" 		  action="JogAxisXDec" />
+  <bind keydata="Left" 		action="JogAxisXDec" />
   <bind keydata="NumPad4" 	action="JogAxisXDec" />
-  <bind keydata="Right" 	  action="JogAxisXInc" />
+  <bind keydata="Right" 	action="JogAxisXInc" />
   <bind keydata="NumPad6" 	action="JogAxisXInc" />
-  <bind keydata="Down" 		  action="JogAxisYDec" />
+  <bind keydata="Down" 		action="JogAxisYDec" />
   <bind keydata="NumPad2" 	action="JogAxisYDec" />
-  <bind keydata="Up" 		    action="JogAxisYInc" />
+  <bind keydata="Up" 		action="JogAxisYInc" />
   <bind keydata="NumPad8" 	action="JogAxisYInc" />
   
   <bind keydata="NumPad1" 	action="JogAxisXDecYDec" />
@@ -38,24 +38,24 @@ Change green marker in control to select step size and speed:
   <bind keydata="NumPad9" 	action="JogAxisXIncYInc" />
   <bind keydata="NumPad3" 	action="JogAxisXIncYDec" />
   
-  <bind keydata="Add" 		  action="JogAxisZDec" />
+  <bind keydata="Add" 		action="JogAxisZDec" />
   <bind keydata="Substract"	action="JogAxisZInc" />
   <bind keydata="NumPad0" 	action="JogAxisADec" />
   <bind keydata="Decimal" 	action="JogAxisAInc" />
-  <bind keydata="Insert" 	  action="JogAxisADec" />
-  <bind keydata="Delete" 	  action="JogAxisAInc" />
+  <bind keydata="Insert" 	action="JogAxisADec" />
+  <bind keydata="Delete" 	action="JogAxisAInc" />
   
   <bind keydata="NumPad5" 	action="JogAxisStop" />
 
-  <bind keydata="Home" 		  action="JogSpeedXYInc" />
-  <bind keydata="End" 		  action="JogSpeedXYDec" />
-  <bind keydata="PageUp" 	  action="JogSpeedZInc" />
+  <bind keydata="Home" 		action="JogSpeedXYInc" />
+  <bind keydata="End" 		action="JogSpeedXYDec" />
+  <bind keydata="PageUp" 	action="JogSpeedZInc" />
   <bind keydata="PageDown"	action="JogSpeedZDec" />
   
 <!-- Buttons on GUI-->  
-  <bind keydata="A, Control, Alt"	    action="StreamStartPause" />
+  <bind keydata="A, Control, Alt"	action="StreamStartPause" />
   <bind keydata="Space, Control, Alt"	action="StreamStop" />
-  <bind keydata="S, Control, Alt"	    action="StreamCheck" />
+  <bind keydata="S, Control, Alt"	action="StreamCheck" />
 
   <bind keydata="F10"	    action="ToggleSpindle" />
   <bind keydata="F11"	    action="ToggleCoolant" />
