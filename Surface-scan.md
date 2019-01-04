@@ -1,4 +1,6 @@
 # Surface scan  
+[Alternative source for Z-Value](#Z-Value-from-DIY-Control-interface)  
+  
 ### How to get the height information of a work piece.   
 * Install a probe at your machine which triggers the Probe pin (A5 at arduino) when touching the work piece surface.
 A NO (normally open) switch, connected to ground and A5, is what we need. (Or when using a NC (normally closed) switch, change $6=1).  
@@ -60,3 +62,10 @@ Z axis was stretched by factor 100 before export to X3D.
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan11.jpg" height="180">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan10.jpg" height="180">
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/surface_scan/surface_scan12.jpg" height="180">   
+  
+  
+### Z-Value from DIY-Control interface  
+Setup your external hardware to send the Z-Value in the format "(PRB:Z-5.12)", where -5.12 the actual Z-Value is.  
+Your hardware should send the value frequently or on trigger when receiving "<IDLE..."  
+In the surface-scan-window set "Probe-Max. depth" to zero. This triggers GRBL-Plotter to process received Z.values instead of sending G38 to grbl. 
+Change Save height also to zero to speed up scan.
