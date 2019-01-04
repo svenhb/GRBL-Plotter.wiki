@@ -1,6 +1,6 @@
 # Hotkeys / Keyboard control  
 Most GUI functions can now be controlled via hotkeys. The list below shows the default assignment with all possible functions.  
-The file hotkeys.xml must be edited manually, but content and a sand-box to try key-codes are available in the setup.  
+The file hotkeys.xml must be edited manually, but content and a sand-box to try key-codes are available in [Setup-HotKeys].  
   
 <img src="https://github.com/svenhb/GRBL-Plotter/blob/master/doc/joystick_keyboard.png" align="right" >  
 Click into the joystick control or press the Num-Lock button to activate the keyboard control - background color switches to green.  
