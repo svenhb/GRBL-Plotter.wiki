@@ -21,3 +21,4 @@
 * [PCB drilling](https://github.com/svenhb/GRBL-Plotter/wiki/PCB-drilling)  
 * [Image Import](https://github.com/svenhb/GRBL-Plotter/wiki/Image-import)  
 * [Drag tool compensation](https://github.com/svenhb/GRBL-Plotter/wiki/Drag-tool-compensation)
+* [Useful code snippets](https://github.com/svenhb/GRBL-Plotter/wiki/Useful-code-snippets)
