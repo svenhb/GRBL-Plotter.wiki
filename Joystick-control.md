@@ -2,6 +2,8 @@
 The machine can be controlled via 
 * mouse at the user interface inside the virtual joystick control    
 ![virtual joystick](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/joystick_virtual.png)   
+Note: if checkbox is checked, current move will be interruppted imediatly when releasing the mouse button.   
+Otherwise, the distance of last move will be finished.   
 * external game pad   
 The control range of the analoge joysticks are divided into 6 segments to get same functionality as the virtual joystick has. Using the same settings, described below.  
 * control via keyboard is supported since version 1.2.2  
