@@ -3,12 +3,14 @@ Check [linuxcnc](http://linuxcnc.org/docs/html/gcode.html) for further GCode inf
 Here are some useful gcodes for use inside scripts or custom buttons:  
 
 ## Move in absolute machine coordinates (homing with end-switches is needed)
+Note: Used coordinates are individual for each machine!
 ```
 G90 G0			(absolute distance mode, rapid move)
-G53 Z-50		(move in machine coordinates to save height)
+G53 Z-10		(move in machine coordinates to save height)
 G53 X-150 Y-50		(move in machine coordinates to stationary switch/tool length sensor)
 ```
 ## Probing (assume units = mm, tool stays above tool length sensor)
+Note: Used coordinates are individual for each machine!
 ```
 G38.3 Z-30 F100		(probe towards tool length sensor, maximum 30 mm downwards, speed 100 mm/min, stop on contact)
 G43.1 Z#PRBZ		(Offset Tool with result from probing)
