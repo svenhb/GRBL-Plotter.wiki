@@ -15,3 +15,17 @@ G43.1 Z#PRBZ		(Offset Tool with result from probing)
 G91 G0 Z5		(move relative 5 mm upwards, to get free from sensor)
 G90			(switch back to absolute distance mode)
 ```
+  
+### Other internal varaibles
+```
+PRBX, ...Y, ...Z	// Probing coordinates
+PRDX, ...Y, ...Z	// Probing delta coordinates delta = actual - last
+MACX, ...Y, ...Z	// actual Machine coordinates
+WACX, ...Y, ...Z	// actual Work coordinates
+MLAX, ...Y, ...Z	// last Machine coordinates (before break)
+WLAX, ...Y, ...Z	// last Work coordinates (before break)
+TOAN			// Tool Actual Number
+TOAX, ...Y, ...Z	// Tool change position
+TOLN			// Tool Last Number
+TOLX, ...Y, ...Z	// Tool Last change position
+```
