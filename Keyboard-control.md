@@ -125,3 +125,11 @@ I hope the key-words for "action" are meaningful enough and default assignments 
 
 </hotkeys>
 ```
+
+## Special functions (starts with #):  
+#Start (Start streaming)  
+#Stop (Stop streaming)  
+#F-10 (-1, 100, +1, +10  Feedr. override)  
+#S-10 (-1, 100, +1, +10  Spindle spd o.)  
+#RST  (soft reset via CTRL-X)  
+#HRST (hardware reset via DTR/RTS)  
