@@ -1,4 +1,16 @@
 # GRBL-Plotter
-A GCode sender for up to two GRBLs to control a CNC and a tool changer.
+Short description / FAQ     
+   
+[How to control a 2nd controller with grbl](###-How-to-control-a-2nd-controller-with-grbl)   
+   
 
-Controlling a 2nd Arduino with GRBL for tool change or 4th (5th, 6th) axis control (GRBL-Plotter is waiting for 'IDLE' on one GRBL before controlling the other). Commands for 2nd GRBL will be introduced via special formatted remarks in GCode e.g.: (^2 G90 X2) to move 2nd GRBL to position X2.
+
+### How to control a 2nd controller with grbl  
+Commands for the 2nd GRBL will be introduced via special formatted remarks in G-Code e.g.: (^2 G90 X2) to move 2nd GRBL to position X2.   
+Video: https://youtu.be/fvYWyE2GBsg   
+Check the scripts in data/scripts   script_pen_select, ..._remove, ..._pickup.   
+
+To set set G54 to zero you may use "(^2 G10 L2 P0 X0 Y0)" P0 = active coordinate system, or use P1 to set G54 explicite..   
+Better read this: http://linuxcnc.org/docs/html/gcode/g-code.html#gcode:g10-l2
+
+
