@@ -9,10 +9,14 @@ Short description / FAQ
 ***
 
 ### Use Cases  
-If enabled, a "Use Case" selection window pops up, when importing a SVG or DXF file.
-![Use Case](https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/screenshots/en_1330_use_case.png)  
+If enabled, a "Use Case" selection window pops up, when importing a SVG or DXF file.  
+<table><tr><td>
+<img src="https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/screenshots/en_1330_use_case.png" align="left" title="Use Case" width="300">  
 A use-case is a preset of some import options, which can be found in [Setup - Graphics Import]   
 **Note:** when changing import options in Setup and reloading a file, select the yellow button "Close Dialog withou changes". Otherwise the use case would overwrite the previous changings.
+</td></tr></table>
+  
+  
 
 ***
 
