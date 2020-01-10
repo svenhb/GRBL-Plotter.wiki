@@ -1,6 +1,7 @@
 # GRBL-Plotter
 Short description / FAQ     
    
+[Use Cases](###-Use-Cases)
 [Hardware suggestions](###-Suggested-Hardware)  
 [How to control a 2nd controller with grbl](###-How-to-control-a-2nd-controller-with-grbl)   
    
@@ -8,7 +9,8 @@ Short description / FAQ
 ***
 
 ### Use Cases  
-If enabled, a "Use Case" selection windows pops up, when importing a SVG or DXF file.
+If enabled, a "Use Case" selection window pops up, when importing a SVG or DXF file.
+![Use Case](doc/screenshots/en_1330_use_case.png?raw=true "Use Case") 
 A use-case is a preset of some import options, which can be found in [Setup - Graphics Import]   
 **Note:** when changing import options in Setup and reloading a file, select the yellow button "Close Dialog withou changes". Otherwise the use case would overwrite the previous changings.
 
