@@ -23,6 +23,11 @@ A use-case is a preset of some import options, which can be found in [Setup - Gr
 ### Suggested Hardware  
 For most of my plotters I ordered complete sets (Arduino, CNC-Shield, motor-drivers) at ebay - just search for "Arduino CNC" or "Uno CNC" or "Nano CNC".   
   
+Note: following hardware failures I got after a while with different Arduino-clones:  
+* grbl status report was still sent continuously, but no other command were accepted until reset  
+* no response at all after sending too  many jogging commands  
+* streaming G-Code was not possible, but manual movement  
+  
 ***
 
 ### How to control a 2nd controller with grbl  
