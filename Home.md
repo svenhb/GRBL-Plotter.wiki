@@ -2,6 +2,7 @@
 Short description / FAQ     
    
 [Use Cases](#use-cases)  
+[Extensions](#extensions)  
 [Hardware suggestions](#suggested-hardware)  
 [How to control a 2nd controller with grbl](#how-to-control-a-2nd-controller-with-grbl)   
    
@@ -16,9 +17,30 @@ A use-case is a preset of some import options, which can be found in [Setup - Gr
 <br><br><b>Note:</b> when changing import options in Setup and reloading a file, select the yellow button "Close Dialog without changes". Otherwise the use case would overwrite the previous changings.
 </td></tr></table>
   
-  
+***  
+### Extensions 
 
-***
+Extensions are user-defined scripts or programs which can be started by GRBL-Plotter.   
+Via the windows registry ("HKEY_CURRENT_USER\\SOFTWARE\\GRBL-Plotter")  
+- the script/program can get the current GCode import settings from GRBL-Plotter for further use
+- the script/program can trigger GRBL-Plotter to get code from the clipboard, which was created before
+
+GRBL-Plotter is polling a specific registry-key and pastes the code from the windows-clipboard on change.
+
+Each script/program, located in \data\extensions will be listed in the menu 'G-Code Creation - Extensions' (except it starts with '_').
+
+As an example I made a HTA script 'GCode_Conic_Spiral.hta' to generate code for a conic spiral, which I needed for an other project.
+
+It seems that HTAs are the only type of simple script which can access registry and clipboard. Just HTML and Javascript can't do it.
+More complex languages like Python are more powerful but need a huge overhead - I don't like it.
+
+
+GRBL-Plotter can paste codes like GCode, SVG and DXF.
+
+https://en.wikipedia.org/wiki/HTML_Application
+
+
+*** 
 
 ### Suggested Hardware  
 For most of my plotters I ordered complete sets (Arduino, CNC-Shield, motor-drivers) at ebay - just search for "Arduino CNC" or "Uno CNC" or "Nano CNC".   
