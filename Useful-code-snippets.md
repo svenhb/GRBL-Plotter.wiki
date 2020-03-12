@@ -30,4 +30,7 @@ TOAN			// Tool Actual Number
 TOAX, ...Y, ...Z	// Tool change position
 TOLN			// Tool Last Number
 TOLX, ...Y, ...Z	// Tool Last change position
+
+GMIX, GMIY, GMIZ	// Minimum values of graphics dimension
+GMAX, GMAY, GMAZ	// Maximum values of graphics dimension
 ```
