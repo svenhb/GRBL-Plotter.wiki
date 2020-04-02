@@ -50,6 +50,22 @@ Note: following hardware failures I got after a while with different Arduino-clo
 * no response at all after sending too  many jogging commands  
 * streaming G-Code was not possible, but manual movement  
   
+I figured out, that high values for feedrate ($110=10000) and acceleration ($120=5000), to speed up processing time for a bare controller card on the desk, causes grbl fails.  
+Log data:   
+```
+Send/Received Data                         Length  Free Buffer
+TX G00 X6.613 Y10.170                          18  21  
+RX G00 Z2.000                                  11  13  
+<Run|WPos:1.916,2.946,2.000|Bf:0,128|FS:1761,1000>  
+RX G00 X6.613 Y10.170                          19  32  
+TX G01 Z-1.100 F500                            16  32  
+<Run|WPos:3.011,4.536,2.412|Bf:51,128|FS:0,0>  
+RX G01 Z-1.100 F500                            17  32  
+TX G01 X6.342 Y10.085 F1000                    24  32  
+RX G01 X6.342 Y10.085 F1000                    25  32  
+```
+**Suddenly the buffer state show 51 available blocks inside the planner buffer (Bf:51,128)**  
+
 ***
 
 ### How to control a 2nd controller with grbl  
