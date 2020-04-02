@@ -50,7 +50,8 @@ Note: following hardware failures I got after a while with different Arduino-clo
 * no response at all after sending too  many jogging commands  
 * streaming G-Code was not possible, but manual movement  
   
-I figured out, that high values for feedrate ($110=10000) and acceleration ($120=5000), to speed up processing time for a bare controller card on the desk, causes grbl fails.  
+I figured out, that too high values for step-rate ($100=800) and feedrate ($110=10000) were the reason for most of the listed problems above. I made this settings to speed-up streaming on a bare controller on the desk.    
+I didn' t follow the rule that 'STEP' frequency must not exceed 30 kHz.   
 Log data:   
 ```
 Send/Received Data                         Length  Free Buffer
