@@ -1,7 +1,8 @@
 # GRBL-Plotter
 Short description / FAQ     
    
-[Use Cases](#use-cases)  
+[Use Cases](#use-cases)   
+[Code Blocks](#code-blocks)   
 [Extensions](#extensions)  
 [Hardware suggestions](#suggested-hardware)  
 [How to control a 2nd controller with grbl](#how-to-control-a-2nd-controller-with-grbl)   
