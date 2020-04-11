@@ -18,6 +18,12 @@ A use-case is a preset of some import options, which can be found in [Setup - Gr
 </td></tr></table>
   
 ***  
+### Code Blocks
+When importing data (SVG, DXF, HPGL etc.), related paths (lines, polygones, circles...) will be surrounded by a XML-Tag 'Figure'. Further on, All paths can be grouped by layer or color with the XML-Tag 'Group'. This XML-Elements I call code blocks.      
+Via GRBL-Plotter the order of this G-Code elements can be changed via moving or sorting of code blocks.
+
+
+***  
 ### Extensions 
 
 Extensions are user-defined scripts or programs which can be started by GRBL-Plotter.   
@@ -51,7 +57,7 @@ Note: following hardware failures I got after a while with different Arduino-clo
 * streaming G-Code was not possible, but manual movement  
   
 I figured out, that too high values for step-rate ($100=800) and feedrate ($110=10000) were the reason for most of the listed problems above. I made this settings to speed-up streaming on a bare controller on the desk.    
-I didn' t follow the rule that 'STEP' frequency must not exceed 30 kHz.   
+**I didn' t follow the rule that 'STEP' frequency must not exceed 30 kHz.**     
 Log data:   
 ```
 Send/Received Data                         Length  Free Buffer
