@@ -22,7 +22,7 @@ A use-case is a preset of some import options, which can be found in [Setup - Gr
 ### Code Blocks
 When importing data (SVG, DXF, HPGL etc.), related paths (lines, polygones, circles...) will be surrounded by a XML-Tag 'Figure'. Further on, all paths can be grouped by layer or color with the XML-Tag 'Group'. This XML-Elements I call code blocks.      
 Via GRBL-Plotter the order of this G-Code elements can be changed via moving or sorting of code blocks.  
-Inside the editor, via 'up' and 'down' keys the you can go through all 'Figures' or 'Groups' and select one by the other.  
+Inside the editor, via the 'up' and 'down' keys you can go through all 'Figures' or 'Groups' and select one by the other, the concerning path will be highlighted inside the 2D-View.  
 
 <table><tr><td colspan='2'>Example Code Blocks:<br><img src="https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/codeblocks/codeblock1.png" title="Code Blocks" ></td></tr>
 <tr><td valign='top'>Moving Code Blocks:<br><img src="https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/codeblocks/codeblock2.png" title="Code Blocks move" ></td><td>Sorting Code Blocks:<br><img src="https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/codeblocks/codeblock3.png" title="Code Blocks sort" ></td></tr></table>
