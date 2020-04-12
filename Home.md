@@ -76,6 +76,8 @@ TX G01 X6.342 Y10.085 F1000                    24  32
 RX G01 X6.342 Y10.085 F1000                    25  32  
 ```
 **Suddenly the buffer state show 51 available blocks inside the planner buffer (Bf:51,128)**  
+Same issue:  
+[CNC 1610 engraver stops half way through](https://github.com/Denvi/Candle/issues/354)  
 
 ***
 
