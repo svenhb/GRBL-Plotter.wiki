@@ -1,6 +1,7 @@
 # GRBL-Plotter
 Short description / FAQ     
    
+[Import options](https://github.com/svenhb/GRBL-Plotter/wiki/Import-options#import-options) (new site)   
 [Use Cases](#use-cases)   
 [Code Blocks](#code-blocks)   
 [Extensions](#extensions)  
