@@ -18,7 +18,7 @@ G91 G0 Z5		(move relative 5 mm upwards, to get free from sensor)
 G90			(switch back to absolute distance mode)
 ```
   
-### Other internal varaibles
+### Other internal variables
 ```
 PRBX, ...Y, ...Z	// Probing coordinates
 PRDX, ...Y, ...Z	// Probing delta coordinates delta = actual - last
