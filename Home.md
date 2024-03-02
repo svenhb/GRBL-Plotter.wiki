@@ -2,6 +2,10 @@
 Short description / FAQ     
 
 #### For updated information check my web-site: [GRBL-Plotter](https://grbl-plotter.de/?setlang=en)   
+ 
+For use under Linux check this description by metzger100: [GRBL-Plotter-Linux](https://github.com/svenhb/GRBL-Plotter/blob/master/doc/GRBL-Plotter-Linux.md)  
+ 
+ 
 
 [Import options](https://github.com/svenhb/GRBL-Plotter/wiki/Import-options#import-options) (new site)   
 [Use Cases](#use-cases)   
